@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Game Engine: gamestate::GameState Struct Reference</title>
+<title>Gadget Game Engine: gamestate::GameState Struct Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Game Engine
+   <div id="projectname">Gadget Game Engine
    </div>
   </td>
  </tr>
@@ -130,6 +130,9 @@ void&#160;</td><td class="memItemRight"><b>Remove</b> (string key)</td></tr>
 void&#160;</td><td class="memItemRight"><b>Clear</b> ()</td></tr>
 <tr class="memitem:a707a47b3764e399fb6cf1fe408c6110e" id="r_a707a47b3764e399fb6cf1fe408c6110e"><td class="memItemLeft"><a id="a707a47b3764e399fb6cf1fe408c6110e" name="a707a47b3764e399fb6cf1fe408c6110e"></a>
 void&#160;</td><td class="memItemRight"><b>SwitchScene</b> (string name)</td></tr>
+<tr class="memitem:a86956baeb8526485b40d4e0c49c5433a" id="r_a86956baeb8526485b40d4e0c49c5433a"><td class="memItemLeft"><a id="a86956baeb8526485b40d4e0c49c5433a" name="a86956baeb8526485b40d4e0c49c5433a"></a>
+void&#160;</td><td class="memItemRight"><b>NextScene</b> ()</td></tr>
+<tr class="memdesc:a86956baeb8526485b40d4e0c49c5433a"><td class="mdescLeft">&#160;</td><td class="mdescRight">After the last scene, the game quits. <br /></td></tr>
 <tr class="memitem:a93a72f52039ea182a7e3d0a5f9ffa412" id="r_a93a72f52039ea182a7e3d0a5f9ffa412"><td class="memItemLeft"><a id="a93a72f52039ea182a7e3d0a5f9ffa412" name="a93a72f52039ea182a7e3d0a5f9ffa412"></a>
 void&#160;</td><td class="memItemRight"><b>RestartScene</b> ()</td></tr>
 <tr class="memitem:a67ed351f5b77c3e624dfa46400353f02" id="r_a67ed351f5b77c3e624dfa46400353f02"><td class="memItemLeft"><a id="a67ed351f5b77c3e624dfa46400353f02" name="a67ed351f5b77c3e624dfa46400353f02"></a>
@@ -142,6 +145,7 @@ string[]&#160;</td><td class="memItemRight"><b>SceneNames</b> ()</td></tr>
 void&#160;</td><td class="memItemRight"><b>Quit</b> ()</td></tr>
 <tr class="memitem:a9d009d7bccf629f3be88e576523f8694" id="r_a9d009d7bccf629f3be88e576523f8694"><td class="memItemLeft"><a id="a9d009d7bccf629f3be88e576523f8694" name="a9d009d7bccf629f3be88e576523f8694"></a>
 bool&#160;</td><td class="memItemRight"><b>QuitRequested</b> ()</td></tr>
+<tr class="memitem:a18371612821deed0eac23bfca21c027f" id="r_a18371612821deed0eac23bfca21c027f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a18371612821deed0eac23bfca21c027f">SetSequence</a> (string[] sequence, string startingScene)</td></tr>
 <tr class="memitem:a82559d9e66ed51622576cab63195773c" id="r_a82559d9e66ed51622576cab63195773c"><td class="memItemLeft"><a id="a82559d9e66ed51622576cab63195773c" name="a82559d9e66ed51622576cab63195773c"></a>
 void&#160;</td><td class="memItemRight"><b>Initialize</b> (string startingScene, string[] sceneNames)</td></tr>
 <tr class="memitem:a715ff3dbe4e211bbdac68e0d7134f6de" id="r_a715ff3dbe4e211bbdac68e0d7134f6de"><td class="memItemLeft"><a id="a715ff3dbe4e211bbdac68e0d7134f6de" name="a715ff3dbe4e211bbdac68e0d7134f6de"></a>
@@ -151,7 +155,38 @@ void&#160;</td><td class="memItemRight"><b>SetCurrentScene</b> (string name)</td
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Data and scene controls shared by all scripts. </p>
-</div><hr/>The documentation for this struct was generated from the following file:<ul>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a18371612821deed0eac23bfca21c027f" name="a18371612821deed0eac23bfca21c027f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18371612821deed0eac23bfca21c027f">&#9670;&#160;</a></span>SetSequence()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gamestate::GameState::SetSequence </td>
+          <td>(</td>
+          <td class="paramtype">string[]</td>          <td class="paramname"><span class="paramname"><em>sequence</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>startingScene</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The scenes in the order the start file lists them. The position starts at the first occurrence of the starting scene. </p>
+
+</div>
+</div>
+<hr/>The documentation for this struct was generated from the following file:<ul>
 <li>source/<b>gamestate.d</b></li>
 </ul>
 </div><!-- contents -->

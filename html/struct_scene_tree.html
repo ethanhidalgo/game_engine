@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Game Engine: SceneTree Struct Reference</title>
+<title>Gadget Game Engine: SceneTree Struct Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Game Engine
+   <div id="projectname">Gadget Game Engine
    </div>
   </td>
  </tr>
@@ -114,6 +114,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_scene_t
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:Mover" id="r_Mover"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_scene_tree_1_1_mover.html">Mover</a></td></tr>
 <tr class="memitem:PendingParent" id="r_PendingParent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_scene_tree_1_1_pending_parent.html">PendingParent</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -125,21 +126,40 @@ void&#160;</td><td class="memItemRight"><b>LoadWorld</b> (string sceneFile)</td>
 <tr class="memitem:a344e29a54f7363a7660aeb00a9d59700" id="r_a344e29a54f7363a7660aeb00a9d59700"><td class="memItemLeft"><a id="a344e29a54f7363a7660aeb00a9d59700" name="a344e29a54f7363a7660aeb00a9d59700"></a>
 void&#160;</td><td class="memItemRight"><b>ResolveParents</b> ()</td></tr>
 <tr class="memdesc:a344e29a54f7363a7660aeb00a9d59700"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attach each entity that named a "Parent" to it. <br /></td></tr>
-<tr class="memitem:a66e95ca59fb35e4808eb4a49ff1b68f9" id="r_a66e95ca59fb35e4808eb4a49ff1b68f9"><td class="memItemLeft"><a id="a66e95ca59fb35e4808eb4a49ff1b68f9" name="a66e95ca59fb35e4808eb4a49ff1b68f9"></a>
-void&#160;</td><td class="memItemRight"><b>LoadEntity</b> (string entityFile)</td></tr>
+<tr class="memitem:a4484ea9bc39bf4c617cde6acad64ab59" id="r_a4484ea9bc39bf4c617cde6acad64ab59"><td class="memItemLeft"><a id="a4484ea9bc39bf4c617cde6acad64ab59" name="a4484ea9bc39bf4c617cde6acad64ab59"></a>
+GameObject&#160;</td><td class="memItemRight"><b>LoadEntity</b> (string entityFile, string instanceName=&quot;&quot;)</td></tr>
 <tr class="memitem:ac2a363626b6876cfcc50b19d037923de" id="r_ac2a363626b6876cfcc50b19d037923de"><td class="memItemLeft"><a id="ac2a363626b6876cfcc50b19d037923de" name="ac2a363626b6876cfcc50b19d037923de"></a>
 void&#160;</td><td class="memItemRight"><b>Input</b> (Camera cam)</td></tr>
 <tr class="memitem:a732e510c26a99da1fec4f5305aa95d3f" id="r_a732e510c26a99da1fec4f5305aa95d3f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a732e510c26a99da1fec4f5305aa95d3f">UpdateCamera</a> (Camera cam)</td></tr>
 <tr class="memitem:a1f23fada527895eeafa82ba31ec4a41a" id="r_a1f23fada527895eeafa82ba31ec4a41a"><td class="memItemLeft"><a id="a1f23fada527895eeafa82ba31ec4a41a" name="a1f23fada527895eeafa82ba31ec4a41a"></a>
 void&#160;</td><td class="memItemRight"><b>Update</b> (Camera cam)</td></tr>
+<tr class="memitem:a5cf5d278c67ce7edaba7be4b381239c3" id="r_a5cf5d278c67ce7edaba7be4b381239c3"><td class="memItemLeft"><a id="a5cf5d278c67ce7edaba7be4b381239c3" name="a5cf5d278c67ce7edaba7be4b381239c3"></a>
+void&#160;</td><td class="memItemRight"><b>PlaceAtCell</b> (GameObject go, SDL_FRect cell)</td></tr>
+<tr class="memdesc:a5cf5d278c67ce7edaba7be4b381239c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Put the entity's top-left corner (where its sprite is drawn from) on the cell's top-left. <br /></td></tr>
+<tr class="memitem:a45111c537f656dc53dc2055bbcaa0168" id="r_a45111c537f656dc53dc2055bbcaa0168"><td class="memItemLeft"><a id="a45111c537f656dc53dc2055bbcaa0168" name="a45111c537f656dc53dc2055bbcaa0168"></a>
+void&#160;</td><td class="memItemRight"><b>CenterOnCell</b> (GameObject go, SDL_FRect cell)</td></tr>
+<tr class="memitem:af201f9a5ae2fdce4e1216bd5d0bb628d" id="r_af201f9a5ae2fdce4e1216bd5d0bb628d"><td class="memItemLeft"><a id="af201f9a5ae2fdce4e1216bd5d0bb628d" name="af201f9a5ae2fdce4e1216bd5d0bb628d"></a>
+void&#160;</td><td class="memItemRight"><b>SpawnAtEntrance</b> (string entityName)</td></tr>
+<tr class="memitem:a07cbe488a69d370f856d04f6ae1db207" id="r_a07cbe488a69d370f856d04f6ae1db207"><td class="memItemLeft"><a id="a07cbe488a69d370f856d04f6ae1db207" name="a07cbe488a69d370f856d04f6ae1db207"></a>
+void&#160;</td><td class="memItemRight"><b>CarryWeaponOver</b> (string playerName)</td></tr>
+<tr class="memdesc:a07cbe488a69d370f856d04f6ae1db207"><td class="mdescLeft">&#160;</td><td class="mdescRight">Re-creates the weapon picked up in an earlier scene and attaches it to this scene's player. <br /></td></tr>
+<tr class="memitem:a86f573f2fd3314aef316aec4ef2a6965" id="r_a86f573f2fd3314aef316aec4ef2a6965"><td class="memItemLeft"><a id="a86f573f2fd3314aef316aec4ef2a6965" name="a86f573f2fd3314aef316aec4ef2a6965"></a>
+bool&#160;</td><td class="memItemRight"><b>CanBeBlocked</b> (GameObject go)</td></tr>
+<tr class="memitem:a2293bf1458d46dc82c78b1802836150c" id="r_a2293bf1458d46dc82c78b1802836150c"><td class="memItemLeft"><a id="a2293bf1458d46dc82c78b1802836150c" name="a2293bf1458d46dc82c78b1802836150c"></a>
+bool&#160;</td><td class="memItemRight"><b>InSolid</b> (<a class="el" href="class_component_transform.html">ComponentTransform</a> transform, <a class="el" href="class_component_collision.html">ComponentCollision</a> col)</td></tr>
+<tr class="memitem:a30be4a470bcd60ce0c67c9691628e1d0" id="r_a30be4a470bcd60ce0c67c9691628e1d0"><td class="memItemLeft"><a id="a30be4a470bcd60ce0c67c9691628e1d0" name="a30be4a470bcd60ce0c67c9691628e1d0"></a>
+void&#160;</td><td class="memItemRight"><b>ResolveSolid</b> (GameObject go, mat3 before)</td></tr>
 <tr class="memitem:a4be2c8927840ca971404125da6c4dc3e" id="r_a4be2c8927840ca971404125da6c4dc3e"><td class="memItemLeft"><a id="a4be2c8927840ca971404125da6c4dc3e" name="a4be2c8927840ca971404125da6c4dc3e"></a>
 void&#160;</td><td class="memItemRight"><b>UpdateGlobals</b> (GameObject go, mat3 parentSpace)</td></tr>
 <tr class="memitem:aaef94ea33de419851c4f7dbbe122b561" id="r_aaef94ea33de419851c4f7dbbe122b561"><td class="memItemLeft"><a id="aaef94ea33de419851c4f7dbbe122b561" name="aaef94ea33de419851c4f7dbbe122b561"></a>
 void&#160;</td><td class="memItemRight"><b>UpdateWorld</b> (Camera cam)</td></tr>
 <tr class="memdesc:aaef94ea33de419851c4f7dbbe122b561"><td class="mdescLeft">&#160;</td><td class="mdescRight">Position the camera, transforms and collision boxes. <br /></td></tr>
 <tr class="memitem:ab22804ea5ce8b891548aaa6971280c93" id="r_ab22804ea5ce8b891548aaa6971280c93"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab22804ea5ce8b891548aaa6971280c93">Render</a> ()</td></tr>
-<tr class="memitem:a6456c44ca5d6850220d9ef0e5dce1677" id="r_a6456c44ca5d6850220d9ef0e5dce1677"><td class="memItemLeft"><a id="a6456c44ca5d6850220d9ef0e5dce1677" name="a6456c44ca5d6850220d9ef0e5dce1677"></a>
-void&#160;</td><td class="memItemRight"><b>RenderTree</b> (GameObject go)</td></tr>
+<tr class="memitem:a1ac141e086c2eb1656d28b64bb204104" id="r_a1ac141e086c2eb1656d28b64bb204104"><td class="memItemLeft"><a id="a1ac141e086c2eb1656d28b64bb204104" name="a1ac141e086c2eb1656d28b64bb204104"></a>
+SDL_Color&#160;</td><td class="memItemRight"><b>ClearColor</b> ()</td></tr>
+<tr class="memdesc:a1ac141e086c2eb1656d28b64bb204104"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_color.html">Color</a> shown where the map has no tile, and around the map. <br /></td></tr>
+<tr class="memitem:a091bdc6cb3b8d49f06e112ee5928f335" id="r_a091bdc6cb3b8d49f06e112ee5928f335"><td class="memItemLeft"><a id="a091bdc6cb3b8d49f06e112ee5928f335" name="a091bdc6cb3b8d49f06e112ee5928f335"></a>
+void&#160;</td><td class="memItemRight"><b>RenderTree</b> (GameObject go, bool abovePass)</td></tr>
 <tr class="memitem:afc982acd4e0a54f5b204c3a8eaacc8ed" id="r_afc982acd4e0a54f5b204c3a8eaacc8ed"><td class="memItemLeft"><a id="afc982acd4e0a54f5b204c3a8eaacc8ed" name="afc982acd4e0a54f5b204c3a8eaacc8ed"></a>
 void&#160;</td><td class="memItemRight"><b>RenderObject</b> (GameObject objComponent)</td></tr>
 </table><table class="memberdecls">
@@ -155,6 +175,8 @@ SDL_Renderer *&#160;</td><td class="memItemRight"><b>mRendererRef</b></td></tr>
 GameObject&#160;</td><td class="memItemRight"><b>mCameraTarget</b> = null</td></tr>
 <tr class="memitem:aec949657afa24d004383d1a4930ecaa4" id="r_aec949657afa24d004383d1a4930ecaa4"><td class="memItemLeft"><a id="aec949657afa24d004383d1a4930ecaa4" name="aec949657afa24d004383d1a4930ecaa4"></a>
 ComponentTilemap&#160;</td><td class="memItemRight"><b>mTilemap</b> = null</td></tr>
+<tr class="memitem:a4df35714889bcf1d89de7c6a6b459da1" id="r_a4df35714889bcf1d89de7c6a6b459da1"><td class="memItemLeft"><a id="a4df35714889bcf1d89de7c6a6b459da1" name="a4df35714889bcf1d89de7c6a6b459da1"></a>
+GameObject&#160;</td><td class="memItemRight"><b>mTilemapObject</b> = null</td></tr>
 <tr class="memitem:a88ccbe0cb3095d529526496f665d96e6" id="r_a88ccbe0cb3095d529526496f665d96e6"><td class="memItemLeft"><a id="a88ccbe0cb3095d529526496f665d96e6" name="a88ccbe0cb3095d529526496f665d96e6"></a>
 <a class="el" href="struct_scene_tree_1_1_pending_parent.html">PendingParent</a>[]&#160;</td><td class="memItemRight"><b>mPendingParents</b></td></tr>
 </table>
@@ -181,7 +203,7 @@ ComponentTilemap&#160;</td><td class="memItemRight"><b>mTilemap</b> = null</td><
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Draw the tree depth-first: a parent, then its children on top of it, then the next root. </p>
+<p>Draw order: everything, then the foreground tiles, then the entities marked "AboveForeground". Each pass goes depth-first: a parent, then its children on top of it, then the next root. </p>
 
 </div>
 </div>

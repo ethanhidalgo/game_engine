@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Game Engine: ResourceManager Struct Reference</title>
+<title>Gadget Game Engine: ResourceManager Struct Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Game Engine
+   <div id="projectname">Gadget Game Engine
    </div>
   </td>
  </tr>
@@ -120,9 +120,11 @@ ResourceHandle&#160;</td><td class="memItemRight"><b>AddResource</b> (Resource r
 Resource&#160;</td><td class="memItemRight"><b>FindResource</b> (ResourceType type, string name)</td></tr>
 <tr class="memitem:a0356eb0ddd2bc5e599bf45014e1903b0" id="r_a0356eb0ddd2bc5e599bf45014e1903b0"><td class="memItemLeft"><a id="a0356eb0ddd2bc5e599bf45014e1903b0" name="a0356eb0ddd2bc5e599bf45014e1903b0"></a>
 bool&#160;</td><td class="memItemRight"><b>LoadAllUnloadedResources</b> ()</td></tr>
+<tr class="memitem:a9ead68510e1a6ccfd4c789e888a5632b" id="r_a9ead68510e1a6ccfd4c789e888a5632b"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#a9ead68510e1a6ccfd4c789e888a5632b">GetOrLoad</a> (ResourceType type, string name, string filepath, void *extra=null)</td></tr>
+<tr class="memitem:a625ab6874acd5e149d26265d490dfd57" id="r_a625ab6874acd5e149d26265d490dfd57"><td class="memItemLeft"><a id="a625ab6874acd5e149d26265d490dfd57" name="a625ab6874acd5e149d26265d490dfd57"></a>
+void&#160;</td><td class="memItemRight"><b>FreeResource</b> (ref Resource r)</td></tr>
 <tr class="memitem:ac7900a305728cf0824c4008c227b5e03" id="r_ac7900a305728cf0824c4008c227b5e03"><td class="memItemLeft"><a id="ac7900a305728cf0824c4008c227b5e03" name="ac7900a305728cf0824c4008c227b5e03"></a>
 void&#160;</td><td class="memItemRight"><b>UnloadAll</b> ()</td></tr>
-<tr class="memdesc:ac7900a305728cf0824c4008c227b5e03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frees everything this manager loaded. <br /></td></tr>
 <tr class="memitem:a94d7d06fee375726adf41c198b048c01" id="r_a94d7d06fee375726adf41c198b048c01"><td class="memItemLeft"><a id="a94d7d06fee375726adf41c198b048c01" name="a94d7d06fee375726adf41c198b048c01"></a>
 string&#160;</td><td class="memItemRight"><b>toString</b> ()</td></tr>
 </table><table class="memberdecls">
@@ -131,6 +133,48 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a405ae79a85822b1777914820a1654a2d" id="r_a405ae79a85822b1777914820a1654a2d"><td class="memItemLeft"><a id="a405ae79a85822b1777914820a1654a2d" name="a405ae79a85822b1777914820a1654a2d"></a>
 Resource[]&#160;</td><td class="memItemRight"><b>mResourceArray</b></td></tr>
 </table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a9ead68510e1a6ccfd4c789e888a5632b" name="a9ead68510e1a6ccfd4c789e888a5632b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ead68510e1a6ccfd4c789e888a5632b">&#9670;&#160;</a></span>GetOrLoad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * ResourceManager::GetOrLoad </td>
+          <td>(</td>
+          <td class="paramtype">ResourceType</td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>filepath</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>extra</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the data for the resource with this type and name, loading it from <span class="tt">filepath</span> first if needed.</p>
+<p>Resources are kept between scenes, so asking again for something that is already loaded is free. Only if the name is already taken by a resource from a DIFFERENT file is the old one freed and replaced (for example, two scenes that both name their music "music" but point at different files). Returns null if the data could not be loaded. </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li>source/<b>handle.d</b></li>
 </ul>

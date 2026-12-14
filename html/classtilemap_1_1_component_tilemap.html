@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Game Engine: tilemap::ComponentTilemap Class Reference</title>
+<title>Gadget Game Engine: tilemap::ComponentTilemap Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Game Engine
+   <div id="projectname">Gadget Game Engine
    </div>
   </td>
  </tr>
@@ -123,11 +123,35 @@ Inheritance diagram for tilemap::ComponentTilemap:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a2a389186dcbf3daf2442d449ae58897f" id="r_a2a389186dcbf3daf2442d449ae58897f"><td class="memItemLeft"><a id="a2a389186dcbf3daf2442d449ae58897f" name="a2a389186dcbf3daf2442d449ae58897f"></a>
-&#160;</td><td class="memItemRight"><b>this</b> (SDL_Renderer *renderer, string filename)</td></tr>
+<tr class="memitem:a0b5df8df4539dd4cd5e699ce2e8380bc" id="r_a0b5df8df4539dd4cd5e699ce2e8380bc"><td class="memItemLeft"><a id="a0b5df8df4539dd4cd5e699ce2e8380bc" name="a0b5df8df4539dd4cd5e699ce2e8380bc"></a>
+&#160;</td><td class="memItemRight"><b>this</b> (SDL_Renderer *renderer, <a class="el" href="struct_resource_manager.html">ResourceManager</a> *manager, string resourceName, string filename)</td></tr>
+<tr class="memdesc:a0b5df8df4539dd4cd5e699ce2e8380bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">resourceName is what the tileset texture is registered as <br /></td></tr>
+<tr class="memitem:a37b821fe58d609ee7426bfdd1552b165" id="r_a37b821fe58d609ee7426bfdd1552b165"><td class="memItemLeft"><a id="a37b821fe58d609ee7426bfdd1552b165" name="a37b821fe58d609ee7426bfdd1552b165"></a>
+bool&#160;</td><td class="memItemRight"><b>HasEntrance</b> ()</td></tr>
+<tr class="memitem:a5580ceb9f811ec06bb4fa42faad52dbe" id="r_a5580ceb9f811ec06bb4fa42faad52dbe"><td class="memItemLeft"><a id="a5580ceb9f811ec06bb4fa42faad52dbe" name="a5580ceb9f811ec06bb4fa42faad52dbe"></a>
+bool&#160;</td><td class="memItemRight"><b>HasExit</b> ()</td></tr>
+<tr class="memitem:ad1cc1d0e53a2ebce82a672abef080b79" id="r_ad1cc1d0e53a2ebce82a672abef080b79"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad1cc1d0e53a2ebce82a672abef080b79">LoadEntranceExit</a> (JSONValue scene)</td></tr>
+<tr class="memitem:a8c11a513a0afebb6e9ae51743842201b" id="r_a8c11a513a0afebb6e9ae51743842201b"><td class="memItemLeft"><a id="a8c11a513a0afebb6e9ae51743842201b" name="a8c11a513a0afebb6e9ae51743842201b"></a>
+SDL_FRect&#160;</td><td class="memItemRight"><b>CellRect</b> (int cx, int cy)</td></tr>
+<tr class="memdesc:a8c11a513a0afebb6e9ae51743842201b"><td class="mdescLeft">&#160;</td><td class="mdescRight">World-space rectangle of a cell (the map sits at the world origin). <br /></td></tr>
+<tr class="memitem:a07b68675126d13b96a07b518c95a31e8" id="r_a07b68675126d13b96a07b518c95a31e8"><td class="memItemLeft"><a id="a07b68675126d13b96a07b518c95a31e8" name="a07b68675126d13b96a07b518c95a31e8"></a>
+SDL_FRect&#160;</td><td class="memItemRight"><b>EntranceRect</b> ()</td></tr>
+<tr class="memitem:ab66b6f282e3324db6bf7f8cbefe56ce0" id="r_ab66b6f282e3324db6bf7f8cbefe56ce0"><td class="memItemLeft"><a id="ab66b6f282e3324db6bf7f8cbefe56ce0" name="ab66b6f282e3324db6bf7f8cbefe56ce0"></a>
+SDL_FRect&#160;</td><td class="memItemRight"><b>ExitRect</b> ()</td></tr>
+<tr class="memitem:afba284f32b2756f06694095a6c9a1f27" id="r_afba284f32b2756f06694095a6c9a1f27"><td class="memItemLeft"><a id="afba284f32b2756f06694095a6c9a1f27" name="afba284f32b2756f06694095a6c9a1f27"></a>
+bool&#160;</td><td class="memItemRight"><b>OverlapsExit</b> (float x, float y, float w, float h)</td></tr>
+<tr class="memdesc:afba284f32b2756f06694095a6c9a1f27"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if a world-space rectangle overlaps the exit cell. Only touching its border doesn't count. <br /></td></tr>
 <tr class="memitem:ab00ff0e421a49181cfba8d4d32dccd2f" id="r_ab00ff0e421a49181cfba8d4d32dccd2f"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#ab00ff0e421a49181cfba8d4d32dccd2f">Update</a> ()</td></tr>
 <tr class="memitem:abdca1120d340c64da55d72bd024e605a" id="r_abdca1120d340c64da55d72bd024e605a"><td class="memItemLeft"><a id="abdca1120d340c64da55d72bd024e605a" name="abdca1120d340c64da55d72bd024e605a"></a>
 void&#160;</td><td class="memItemRight"><b>Render</b> (SDL_Renderer *renderer, float offX, float offY)</td></tr>
+<tr class="memitem:a78dcaf4be05f5b4086f307facc5aa970" id="r_a78dcaf4be05f5b4086f307facc5aa970"><td class="memItemLeft"><a id="a78dcaf4be05f5b4086f307facc5aa970" name="a78dcaf4be05f5b4086f307facc5aa970"></a>
+void&#160;</td><td class="memItemRight"><b>RenderForeground</b> (SDL_Renderer *renderer, float offX, float offY)</td></tr>
+<tr class="memitem:a9be680596f1f742747bf3e7d4ca77418" id="r_a9be680596f1f742747bf3e7d4ca77418"><td class="memItemLeft"><a id="a9be680596f1f742747bf3e7d4ca77418" name="a9be680596f1f742747bf3e7d4ca77418"></a>
+uint&#160;</td><td class="memItemRight"><b>GetFlagsAt</b> (float x, float y)</td></tr>
+<tr class="memdesc:a9be680596f1f742747bf3e7d4ca77418"><td class="mdescLeft">&#160;</td><td class="mdescRight">Property bits at a world position (the map sits at the world origin). <br /></td></tr>
+<tr class="memitem:a6f1270fd373f35e99e1334da1d3940bc" id="r_a6f1270fd373f35e99e1334da1d3940bc"><td class="memItemLeft"><a id="a6f1270fd373f35e99e1334da1d3940bc" name="a6f1270fd373f35e99e1334da1d3940bc"></a>
+uint&#160;</td><td class="memItemRight"><b>GetFlagsInRect</b> (float x, float y, float w, float h)</td></tr>
+<tr class="memdesc:a6f1270fd373f35e99e1334da1d3940bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Property bits of every cell a world-space rectangle touches. <br /></td></tr>
 <tr class="memitem:a9e011f1fa6d54fa9b6c0973af63824cb" id="r_a9e011f1fa6d54fa9b6c0973af63824cb"><td class="memItemLeft"><a id="a9e011f1fa6d54fa9b6c0973af63824cb" name="a9e011f1fa6d54fa9b6c0973af63824cb"></a>
 float&#160;</td><td class="memItemRight"><b>PixelWidth</b> ()</td></tr>
 <tr class="memitem:a247aeb97c4ec85850060944a81c74390" id="r_a247aeb97c4ec85850060944a81c74390"><td class="memItemLeft"><a id="a247aeb97c4ec85850060944a81c74390" name="a247aeb97c4ec85850060944a81c74390"></a>
@@ -141,10 +165,46 @@ Public Attributes</h2></td></tr>
 <a class="el" href="structtilemap_1_1_drawable_tile_map.html">DrawableTileMap</a>&#160;</td><td class="memItemRight"><b>mMap</b></td></tr>
 <tr class="memitem:a91752874bf02fca8edbf08f81fc29563" id="r_a91752874bf02fca8edbf08f81fc29563"><td class="memItemLeft"><a id="a91752874bf02fca8edbf08f81fc29563" name="a91752874bf02fca8edbf08f81fc29563"></a>
 string&#160;</td><td class="memItemRight"><b>mFilename</b></td></tr>
+<tr class="memitem:a574db93288bc165f75f8765770115721" id="r_a574db93288bc165f75f8765770115721"><td class="memItemLeft"><a id="a574db93288bc165f75f8765770115721" name="a574db93288bc165f75f8765770115721"></a>
+ubyte[3]&#160;</td><td class="memItemRight"><b>mVoidColor</b> = [20, 0, 0]</td></tr>
+<tr class="memitem:a990b2bf97e9217b67b5ffd32b61b7010" id="r_a990b2bf97e9217b67b5ffd32b61b7010"><td class="memItemLeft"><a id="a990b2bf97e9217b67b5ffd32b61b7010" name="a990b2bf97e9217b67b5ffd32b61b7010"></a>
+int&#160;</td><td class="memItemRight"><b>mEntranceX</b> = -1</td></tr>
+<tr class="memitem:a704739350e625adbdf2336e38b1f8f9f" id="r_a704739350e625adbdf2336e38b1f8f9f"><td class="memItemLeft"><a id="a704739350e625adbdf2336e38b1f8f9f" name="a704739350e625adbdf2336e38b1f8f9f"></a>
+int&#160;</td><td class="memItemRight"><b>mEntranceY</b> = -1</td></tr>
+<tr class="memitem:af23afaef25c0700fea016db7c116be8a" id="r_af23afaef25c0700fea016db7c116be8a"><td class="memItemLeft"><a id="af23afaef25c0700fea016db7c116be8a" name="af23afaef25c0700fea016db7c116be8a"></a>
+int&#160;</td><td class="memItemRight"><b>mExitX</b> = -1</td></tr>
+<tr class="memitem:a44fca6981fff65a76d9a5bcc4c413054" id="r_a44fca6981fff65a76d9a5bcc4c413054"><td class="memItemLeft"><a id="a44fca6981fff65a76d9a5bcc4c413054" name="a44fca6981fff65a76d9a5bcc4c413054"></a>
+int&#160;</td><td class="memItemRight"><b>mExitY</b> = -1</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Component that loads a tilemap JSON (as written by tiledrawer) and draws it. The owner's TRANSFORM places the map in the world; the camera offset is already part of the transform's world matrix. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ad1cc1d0e53a2ebce82a672abef080b79" name="ad1cc1d0e53a2ebce82a672abef080b79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1cc1d0e53a2ebce82a672abef080b79">&#9670;&#160;</a></span>LoadEntranceExit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void tilemap::ComponentTilemap::LoadEntranceExit </td>
+          <td>(</td>
+          <td class="paramtype">JSONValue</td>          <td class="paramname"><span class="paramname"><em>scene</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Reads "Entrance" and "Exit" ([column, row]) from a scene file. A missing or out-of-map entry is left as "none". </p>
+
+</div>
+</div>
 <a id="ab00ff0e421a49181cfba8d4d32dccd2f" name="ab00ff0e421a49181cfba8d4d32dccd2f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab00ff0e421a49181cfba8d4d32dccd2f">&#9670;&#160;</a></span>Update()</h2>
 
