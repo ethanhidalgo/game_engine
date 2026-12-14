@@ -1,0 +1,5 @@
+<map id="IHittable" name="IHittable">
+<area shape="rect" id="Node000001" title="Implemented by scripts whose entity can be damaged and pushed (the player)." alt="" coords="5,5,76,31"/>
+<area shape="rect" id="Node000002" href="$interface_i_enemy.html" title=" " alt="" coords="7,79,74,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="43,45,43,79,38,78,38,48"/>
+</map>

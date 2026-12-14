@@ -1,8 +1,5 @@
 var searchData=
 [
-  ['unload_0',['Unload',['../struct_sound.html#aa0bf131866d705417fdac87e251edc21',1,'Sound']]],
-  ['updatecamera_1',['UpdateCamera',['../struct_scene_tree.html#a732e510c26a99da1fec4f5305aa95d3f',1,'SceneTree']]],
-  ['updateframe_2',['UpdateFrame',['../class_component_texture.html#aadb7eff4e97c6cc6063647973fe3cca1',1,'ComponentTexture']]],
-  ['updatemouse_3',['UpdateMouse',['../struct_gui_state.html#ab4ec1dab0b52fb7f6c9b75270a358256',1,'GuiState']]],
-  ['updateworld_4',['UpdateWorld',['../struct_scene_tree.html#aaef94ea33de419851c4f7dbbe122b561',1,'SceneTree']]]
+  ['nextscene_0',['NextScene',['../structgamestate_1_1_game_state.html#a86956baeb8526485b40d4e0c49c5433a',1,'gamestate::GameState']]],
+  ['normalize_1',['Normalize',['../namespacevec2.html#a956d8f6a1469245af17b3e50b24a0422',1,'vec2']]]
 ];

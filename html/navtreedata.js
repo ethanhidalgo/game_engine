@@ -25,25 +25,55 @@
 var NAVTREE =
 [
   [ "Gadget Game Engine", "index.html", [
+    [ "Game/Engine Publicity", "md_readme.html", [
+      [ "Compilation Instructions", "md_readme.html#autotoc_md1", null ],
+      [ "Add any additional notes here", "md_readme.html#autotoc_md2", null ],
+      [ "Project Hieararchy", "md_readme.html#autotoc_md3", [
+        [ "./Engine Directory Organization", "md_readme.html#autotoc_md4", null ]
+      ] ]
+    ] ],
+    [ "Namespaces", "namespaces.html", [
+      [ "Namespace List", "namespaces.html", "namespaces_dup" ],
+      [ "Namespace Members", "namespacemembers.html", [
+        [ "All", "namespacemembers.html", null ],
+        [ "Functions", "namespacemembers_func.html", null ],
+        [ "Variables", "namespacemembers_vars.html", null ],
+        [ "Typedefs", "namespacemembers_type.html", null ],
+        [ "Enumerations", "namespacemembers_enum.html", null ],
+        [ "Enumerator", "namespacemembers_eval.html", null ]
+      ] ]
+    ] ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],
       [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
       [ "Class Members", "functions.html", [
-        [ "All", "functions.html", null ],
-        [ "Functions", "functions_func.html", null ],
+        [ "All", "functions.html", "functions_dup" ],
+        [ "Functions", "functions_func.html", "functions_func" ],
         [ "Variables", "functions_vars.html", null ]
       ] ]
     ] ],
     [ "Files", "files.html", [
-      [ "File List", "files.html", "files_dup" ]
+      [ "File List", "files.html", "files_dup" ],
+      [ "File Members", "globals.html", [
+        [ "All", "globals.html", "globals_dup" ],
+        [ "Functions", "globals_func.html", null ],
+        [ "Variables", "globals_vars.html", null ],
+        [ "Typedefs", "globals_type.html", null ],
+        [ "Enumerations", "globals_enum.html", null ],
+        [ "Enumerator", "globals_eval.html", null ]
+      ] ]
     ] ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"annotated.html"
+"annotated.html",
+"classtilemap_1_1_component_tilemap.html#afba284f32b2756f06694095a6c9a1f27",
+"matrix_8d.html#a8b50e5da6a0cecfd4d82f96b59aa54fa",
+"slime__script_8d.html#a7ef3b3d823dc5b1e79551be014494ea7",
+"structtilemap_1_1_drawable_tile_map.html#af03d977c1a6131eba4184665a6a5d9af"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

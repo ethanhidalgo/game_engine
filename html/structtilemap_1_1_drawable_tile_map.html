@@ -111,55 +111,464 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('structtilemap_
   <div class="headertitle"><div class="title">tilemap::DrawableTileMap Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
+<div class="dynheader">
+Collaboration diagram for tilemap::DrawableTileMap:</div>
+<div class="dyncontent">
+<div class="center"><img src="structtilemap_1_1_drawable_tile_map__coll__graph.png" border="0" usemap="#atilemap_1_1_drawable_tile_map_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="atilemap_1_1_drawable_tile_map_coll__map" id="atilemap_1_1_drawable_tile_map_coll__map">
+<area shape="rect" title=" " alt="" coords="5,102,178,128"/>
+<area shape="rect" href="structtilemap_1_1_tile_set.html" title=" " alt="" coords="35,5,148,31"/>
+<area shape="poly" title=" " alt="" coords="94,45,94,102,89,101,89,48"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a90b5f59b2adfc3c52bdcfad8ce81e052" id="r_a90b5f59b2adfc3c52bdcfad8ce81e052"><td class="memItemLeft"><a id="a90b5f59b2adfc3c52bdcfad8ce81e052" name="a90b5f59b2adfc3c52bdcfad8ce81e052"></a>
-&#160;</td><td class="memItemRight"><b>this</b> (TileSet t, int xSize, int ySize, int zoom, int[] tiles, int[] foreground, uint[] flags)</td></tr>
-<tr class="memdesc:a90b5f59b2adfc3c52bdcfad8ce81e052"><td class="mdescLeft">&#160;</td><td class="mdescRight">All three arrays are row-major: array[y * xSize + x]. <br /></td></tr>
-<tr class="memitem:af03d977c1a6131eba4184665a6a5d9af" id="r_af03d977c1a6131eba4184665a6a5d9af"><td class="memItemLeft"><a id="af03d977c1a6131eba4184665a6a5d9af" name="af03d977c1a6131eba4184665a6a5d9af"></a>
-void&#160;</td><td class="memItemRight"><b>Render</b> (SDL_Renderer *renderer, float offX, float offY)</td></tr>
-<tr class="memdesc:af03d977c1a6131eba4184665a6a5d9af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw the background layer, shifted by (offX,offY) pixels (the camera offset). <br /></td></tr>
-<tr class="memitem:a845e6070fb5d75e193c3b77f0009d95d" id="r_a845e6070fb5d75e193c3b77f0009d95d"><td class="memItemLeft"><a id="a845e6070fb5d75e193c3b77f0009d95d" name="a845e6070fb5d75e193c3b77f0009d95d"></a>
-void&#160;</td><td class="memItemRight"><b>RenderForeground</b> (SDL_Renderer *renderer, float offX, float offY)</td></tr>
-<tr class="memdesc:a845e6070fb5d75e193c3b77f0009d95d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw the foreground layer. The game calls this after drawing the entities. <br /></td></tr>
-<tr class="memitem:a1ac86307b34a9c72068fe924d1afe8c2" id="r_a1ac86307b34a9c72068fe924d1afe8c2"><td class="memItemLeft"><a id="a1ac86307b34a9c72068fe924d1afe8c2" name="a1ac86307b34a9c72068fe924d1afe8c2"></a>
-float&#160;</td><td class="memItemRight"><b>PixelWidth</b> ()</td></tr>
-<tr class="memdesc:a1ac86307b34a9c72068fe924d1afe8c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size of the whole map in pixels (zoom included). <br /></td></tr>
-<tr class="memitem:a75347cd6c77bbc3f7b4d085d62c128da" id="r_a75347cd6c77bbc3f7b4d085d62c128da"><td class="memItemLeft"><a id="a75347cd6c77bbc3f7b4d085d62c128da" name="a75347cd6c77bbc3f7b4d085d62c128da"></a>
-float&#160;</td><td class="memItemRight"><b>PixelHeight</b> ()</td></tr>
-<tr class="memitem:ac2f9fb625bf2ce02d80a1778148b7385" id="r_ac2f9fb625bf2ce02d80a1778148b7385"><td class="memItemLeft"><a id="ac2f9fb625bf2ce02d80a1778148b7385" name="ac2f9fb625bf2ce02d80a1778148b7385"></a>
-int&#160;</td><td class="memItemRight"><b>GetTileAt</b> (float localX, float localY)</td></tr>
-<tr class="memdesc:ac2f9fb625bf2ce02d80a1778148b7385"><td class="mdescLeft">&#160;</td><td class="mdescRight">Background tile at a map-local pixel position, or -1 when outside the map. <br /></td></tr>
-<tr class="memitem:abcbaf87feea67073d7882c16380f9883" id="r_abcbaf87feea67073d7882c16380f9883"><td class="memItemLeft"><a id="abcbaf87feea67073d7882c16380f9883" name="abcbaf87feea67073d7882c16380f9883"></a>
-uint&#160;</td><td class="memItemRight"><b>GetFlagsAtCell</b> (int x, int y)</td></tr>
-<tr class="memdesc:abcbaf87feea67073d7882c16380f9883"><td class="mdescLeft">&#160;</td><td class="mdescRight">Property bits of one cell. Outside the map there are none. <br /></td></tr>
-<tr class="memitem:a2475eb5211b38f142e06f8f46f69baa5" id="r_a2475eb5211b38f142e06f8f46f69baa5"><td class="memItemLeft"><a id="a2475eb5211b38f142e06f8f46f69baa5" name="a2475eb5211b38f142e06f8f46f69baa5"></a>
-uint&#160;</td><td class="memItemRight"><b>GetFlagsAt</b> (float localX, float localY)</td></tr>
-<tr class="memdesc:a2475eb5211b38f142e06f8f46f69baa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Property bits at a map-local pixel position. <br /></td></tr>
-<tr class="memitem:a2a4b34c4e93da6201ba59dd33189563e" id="r_a2a4b34c4e93da6201ba59dd33189563e"><td class="memItemLeft"><a id="a2a4b34c4e93da6201ba59dd33189563e" name="a2a4b34c4e93da6201ba59dd33189563e"></a>
-uint&#160;</td><td class="memItemRight"><b>GetFlagsInRect</b> (float x, float y, float w, float h)</td></tr>
-<tr class="memdesc:a2a4b34c4e93da6201ba59dd33189563e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every property bit found in any cell the rectangle touches (map-local pixels). <br /></td></tr>
+<tr class="memitem:a90b5f59b2adfc3c52bdcfad8ce81e052" id="r_a90b5f59b2adfc3c52bdcfad8ce81e052"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a90b5f59b2adfc3c52bdcfad8ce81e052">this</a> (<a class="el" href="structtilemap_1_1_tile_set.html">TileSet</a> t, int xSize, int ySize, int zoom, int[] tiles, int[] foreground, uint[] flags)</td></tr>
+<tr class="memdesc:a90b5f59b2adfc3c52bdcfad8ce81e052"><td class="mdescLeft">&#160;</td><td class="mdescRight">All three arrays are row-major: array[y * xSize + x].  <br /></td></tr>
+<tr class="memitem:af03d977c1a6131eba4184665a6a5d9af" id="r_af03d977c1a6131eba4184665a6a5d9af"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af03d977c1a6131eba4184665a6a5d9af">Render</a> (SDL_Renderer *renderer, float offX, float offY)</td></tr>
+<tr class="memdesc:af03d977c1a6131eba4184665a6a5d9af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw the background layer, shifted by (offX,offY) pixels (the camera offset).  <br /></td></tr>
+<tr class="memitem:a845e6070fb5d75e193c3b77f0009d95d" id="r_a845e6070fb5d75e193c3b77f0009d95d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a845e6070fb5d75e193c3b77f0009d95d">RenderForeground</a> (SDL_Renderer *renderer, float offX, float offY)</td></tr>
+<tr class="memdesc:a845e6070fb5d75e193c3b77f0009d95d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw the foreground layer. The game calls this after drawing the entities.  <br /></td></tr>
+<tr class="memitem:a1ac86307b34a9c72068fe924d1afe8c2" id="r_a1ac86307b34a9c72068fe924d1afe8c2"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a1ac86307b34a9c72068fe924d1afe8c2">PixelWidth</a> ()</td></tr>
+<tr class="memdesc:a1ac86307b34a9c72068fe924d1afe8c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size of the whole map in pixels (zoom included).  <br /></td></tr>
+<tr class="memitem:a75347cd6c77bbc3f7b4d085d62c128da" id="r_a75347cd6c77bbc3f7b4d085d62c128da"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a75347cd6c77bbc3f7b4d085d62c128da">PixelHeight</a> ()</td></tr>
+<tr class="memitem:ac2f9fb625bf2ce02d80a1778148b7385" id="r_ac2f9fb625bf2ce02d80a1778148b7385"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ac2f9fb625bf2ce02d80a1778148b7385">GetTileAt</a> (float localX, float localY)</td></tr>
+<tr class="memdesc:ac2f9fb625bf2ce02d80a1778148b7385"><td class="mdescLeft">&#160;</td><td class="mdescRight">Background tile at a map-local pixel position, or -1 when outside the map.  <br /></td></tr>
+<tr class="memitem:abcbaf87feea67073d7882c16380f9883" id="r_abcbaf87feea67073d7882c16380f9883"><td class="memItemLeft">uint&#160;</td><td class="memItemRight"><a class="el" href="#abcbaf87feea67073d7882c16380f9883">GetFlagsAtCell</a> (int x, int y)</td></tr>
+<tr class="memdesc:abcbaf87feea67073d7882c16380f9883"><td class="mdescLeft">&#160;</td><td class="mdescRight">Property bits of one cell. Outside the map there are none.  <br /></td></tr>
+<tr class="memitem:a2475eb5211b38f142e06f8f46f69baa5" id="r_a2475eb5211b38f142e06f8f46f69baa5"><td class="memItemLeft">uint&#160;</td><td class="memItemRight"><a class="el" href="#a2475eb5211b38f142e06f8f46f69baa5">GetFlagsAt</a> (float localX, float localY)</td></tr>
+<tr class="memdesc:a2475eb5211b38f142e06f8f46f69baa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Property bits at a map-local pixel position.  <br /></td></tr>
+<tr class="memitem:a2a4b34c4e93da6201ba59dd33189563e" id="r_a2a4b34c4e93da6201ba59dd33189563e"><td class="memItemLeft">uint&#160;</td><td class="memItemRight"><a class="el" href="#a2a4b34c4e93da6201ba59dd33189563e">GetFlagsInRect</a> (float x, float y, float w, float h)</td></tr>
+<tr class="memdesc:a2a4b34c4e93da6201ba59dd33189563e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every property bit found in any cell the rectangle touches (map-local pixels).  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a104da01eccf7113a58358b5af1521013" id="r_a104da01eccf7113a58358b5af1521013"><td class="memItemLeft"><a id="a104da01eccf7113a58358b5af1521013" name="a104da01eccf7113a58358b5af1521013"></a>
-int&#160;</td><td class="memItemRight"><b>mMapXSize</b></td></tr>
-<tr class="memitem:ad5238ec0d429a1bbcfb35c4665699e37" id="r_ad5238ec0d429a1bbcfb35c4665699e37"><td class="memItemLeft"><a id="ad5238ec0d429a1bbcfb35c4665699e37" name="ad5238ec0d429a1bbcfb35c4665699e37"></a>
-int&#160;</td><td class="memItemRight"><b>mMapYSize</b></td></tr>
-<tr class="memitem:af5bc8ee1ff9adec9ef17dfc6f705e3ac" id="r_af5bc8ee1ff9adec9ef17dfc6f705e3ac"><td class="memItemLeft"><a id="af5bc8ee1ff9adec9ef17dfc6f705e3ac" name="af5bc8ee1ff9adec9ef17dfc6f705e3ac"></a>
-int&#160;</td><td class="memItemRight"><b>mZoomFactor</b> = 1</td></tr>
-<tr class="memitem:a8b9e1bd703571fcfb66560aed8f90c85" id="r_a8b9e1bd703571fcfb66560aed8f90c85"><td class="memItemLeft"><a id="a8b9e1bd703571fcfb66560aed8f90c85" name="a8b9e1bd703571fcfb66560aed8f90c85"></a>
-TileSet&#160;</td><td class="memItemRight"><b>mTileSet</b></td></tr>
-<tr class="memitem:a3c9ad55d7c06afb12ab208fe0b45b6b1" id="r_a3c9ad55d7c06afb12ab208fe0b45b6b1"><td class="memItemLeft"><a id="a3c9ad55d7c06afb12ab208fe0b45b6b1" name="a3c9ad55d7c06afb12ab208fe0b45b6b1"></a>
-int[][]&#160;</td><td class="memItemRight"><b>mTiles</b></td></tr>
-<tr class="memitem:ad0d6c52aa0470a9275b51ceeefeb7adc" id="r_ad0d6c52aa0470a9275b51ceeefeb7adc"><td class="memItemLeft"><a id="ad0d6c52aa0470a9275b51ceeefeb7adc" name="ad0d6c52aa0470a9275b51ceeefeb7adc"></a>
-int[][]&#160;</td><td class="memItemRight"><b>mForeground</b></td></tr>
-<tr class="memitem:a09b8bfa256265727af2d8329db15d184" id="r_a09b8bfa256265727af2d8329db15d184"><td class="memItemLeft"><a id="a09b8bfa256265727af2d8329db15d184" name="a09b8bfa256265727af2d8329db15d184"></a>
-uint[][]&#160;</td><td class="memItemRight"><b>mFlags</b></td></tr>
+<tr class="memitem:a104da01eccf7113a58358b5af1521013" id="r_a104da01eccf7113a58358b5af1521013"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a104da01eccf7113a58358b5af1521013">mMapXSize</a></td></tr>
+<tr class="memitem:ad5238ec0d429a1bbcfb35c4665699e37" id="r_ad5238ec0d429a1bbcfb35c4665699e37"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ad5238ec0d429a1bbcfb35c4665699e37">mMapYSize</a></td></tr>
+<tr class="memitem:af5bc8ee1ff9adec9ef17dfc6f705e3ac" id="r_af5bc8ee1ff9adec9ef17dfc6f705e3ac"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af5bc8ee1ff9adec9ef17dfc6f705e3ac">mZoomFactor</a> = 1</td></tr>
+<tr class="memitem:a8b9e1bd703571fcfb66560aed8f90c85" id="r_a8b9e1bd703571fcfb66560aed8f90c85"><td class="memItemLeft"><a class="el" href="structtilemap_1_1_tile_set.html">TileSet</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8b9e1bd703571fcfb66560aed8f90c85">mTileSet</a></td></tr>
+<tr class="memitem:a3c9ad55d7c06afb12ab208fe0b45b6b1" id="r_a3c9ad55d7c06afb12ab208fe0b45b6b1"><td class="memItemLeft">int[][]&#160;</td><td class="memItemRight"><a class="el" href="#a3c9ad55d7c06afb12ab208fe0b45b6b1">mTiles</a></td></tr>
+<tr class="memitem:ad0d6c52aa0470a9275b51ceeefeb7adc" id="r_ad0d6c52aa0470a9275b51ceeefeb7adc"><td class="memItemLeft">int[][]&#160;</td><td class="memItemRight"><a class="el" href="#ad0d6c52aa0470a9275b51ceeefeb7adc">mForeground</a></td></tr>
+<tr class="memitem:a09b8bfa256265727af2d8329db15d184" id="r_a09b8bfa256265727af2d8329db15d184"><td class="memItemLeft">uint[][]&#160;</td><td class="memItemRight"><a class="el" href="#a09b8bfa256265727af2d8329db15d184">mFlags</a></td></tr>
 </table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a90b5f59b2adfc3c52bdcfad8ce81e052" name="a90b5f59b2adfc3c52bdcfad8ce81e052"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90b5f59b2adfc3c52bdcfad8ce81e052">&#9670;&#160;</a></span>this()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">tilemap::DrawableTileMap::this </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structtilemap_1_1_tile_set.html">TileSet</a></td>          <td class="paramname"><span class="paramname"><em>t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>xSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ySize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>zoom</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int[]</td>          <td class="paramname"><span class="paramname"><em>tiles</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int[]</td>          <td class="paramname"><span class="paramname"><em>foreground</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint[]</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>All three arrays are row-major: array[y * xSize + x]. </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a2475eb5211b38f142e06f8f46f69baa5" name="a2475eb5211b38f142e06f8f46f69baa5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2475eb5211b38f142e06f8f46f69baa5">&#9670;&#160;</a></span>GetFlagsAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint tilemap::DrawableTileMap::GetFlagsAt </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>localX</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>localY</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Property bits at a map-local pixel position. </p>
+
+</div>
+</div>
+<a id="abcbaf87feea67073d7882c16380f9883" name="abcbaf87feea67073d7882c16380f9883"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcbaf87feea67073d7882c16380f9883">&#9670;&#160;</a></span>GetFlagsAtCell()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint tilemap::DrawableTileMap::GetFlagsAtCell </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Property bits of one cell. Outside the map there are none. </p>
+
+</div>
+</div>
+<a id="a2a4b34c4e93da6201ba59dd33189563e" name="a2a4b34c4e93da6201ba59dd33189563e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a4b34c4e93da6201ba59dd33189563e">&#9670;&#160;</a></span>GetFlagsInRect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint tilemap::DrawableTileMap::GetFlagsInRect </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>w</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>h</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Every property bit found in any cell the rectangle touches (map-local pixels). </p>
+
+</div>
+</div>
+<a id="ac2f9fb625bf2ce02d80a1778148b7385" name="ac2f9fb625bf2ce02d80a1778148b7385"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2f9fb625bf2ce02d80a1778148b7385">&#9670;&#160;</a></span>GetTileAt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int tilemap::DrawableTileMap::GetTileAt </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>localX</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>localY</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Background tile at a map-local pixel position, or -1 when outside the map. </p>
+
+</div>
+</div>
+<a id="a75347cd6c77bbc3f7b4d085d62c128da" name="a75347cd6c77bbc3f7b4d085d62c128da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75347cd6c77bbc3f7b4d085d62c128da">&#9670;&#160;</a></span>PixelHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float tilemap::DrawableTileMap::PixelHeight </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1ac86307b34a9c72068fe924d1afe8c2" name="a1ac86307b34a9c72068fe924d1afe8c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ac86307b34a9c72068fe924d1afe8c2">&#9670;&#160;</a></span>PixelWidth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float tilemap::DrawableTileMap::PixelWidth </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Size of the whole map in pixels (zoom included). </p>
+
+</div>
+</div>
+<a id="af03d977c1a6131eba4184665a6a5d9af" name="af03d977c1a6131eba4184665a6a5d9af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af03d977c1a6131eba4184665a6a5d9af">&#9670;&#160;</a></span>Render()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void tilemap::DrawableTileMap::Render </td>
+          <td>(</td>
+          <td class="paramtype">SDL_Renderer *</td>          <td class="paramname"><span class="paramname"><em>renderer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>offX</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>offY</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Draw the background layer, shifted by (offX,offY) pixels (the camera offset). </p>
+
+</div>
+</div>
+<a id="a845e6070fb5d75e193c3b77f0009d95d" name="a845e6070fb5d75e193c3b77f0009d95d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a845e6070fb5d75e193c3b77f0009d95d">&#9670;&#160;</a></span>RenderForeground()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void tilemap::DrawableTileMap::RenderForeground </td>
+          <td>(</td>
+          <td class="paramtype">SDL_Renderer *</td>          <td class="paramname"><span class="paramname"><em>renderer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>offX</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>offY</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Draw the foreground layer. The game calls this after drawing the entities. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a09b8bfa256265727af2d8329db15d184" name="a09b8bfa256265727af2d8329db15d184"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09b8bfa256265727af2d8329db15d184">&#9670;&#160;</a></span>mFlags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint [][] tilemap::DrawableTileMap::mFlags</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad0d6c52aa0470a9275b51ceeefeb7adc" name="ad0d6c52aa0470a9275b51ceeefeb7adc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0d6c52aa0470a9275b51ceeefeb7adc">&#9670;&#160;</a></span>mForeground</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int [][] tilemap::DrawableTileMap::mForeground</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a104da01eccf7113a58358b5af1521013" name="a104da01eccf7113a58358b5af1521013"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a104da01eccf7113a58358b5af1521013">&#9670;&#160;</a></span>mMapXSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int tilemap::DrawableTileMap::mMapXSize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad5238ec0d429a1bbcfb35c4665699e37" name="ad5238ec0d429a1bbcfb35c4665699e37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5238ec0d429a1bbcfb35c4665699e37">&#9670;&#160;</a></span>mMapYSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int tilemap::DrawableTileMap::mMapYSize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3c9ad55d7c06afb12ab208fe0b45b6b1" name="a3c9ad55d7c06afb12ab208fe0b45b6b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c9ad55d7c06afb12ab208fe0b45b6b1">&#9670;&#160;</a></span>mTiles</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int [][] tilemap::DrawableTileMap::mTiles</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8b9e1bd703571fcfb66560aed8f90c85" name="a8b9e1bd703571fcfb66560aed8f90c85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b9e1bd703571fcfb66560aed8f90c85">&#9670;&#160;</a></span>mTileSet</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structtilemap_1_1_tile_set.html">TileSet</a> tilemap::DrawableTileMap::mTileSet</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af5bc8ee1ff9adec9ef17dfc6f705e3ac" name="af5bc8ee1ff9adec9ef17dfc6f705e3ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5bc8ee1ff9adec9ef17dfc6f705e3ac">&#9670;&#160;</a></span>mZoomFactor</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int tilemap::DrawableTileMap::mZoomFactor = 1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>source/<b>tilemap.d</b></li>
+<li>source/<a class="el" href="source_2tilemap_8d.html">tilemap.d</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -174,7 +583,7 @@ uint[][]&#160;</td><td class="memItemRight"><b>mFlags</b></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>tilemap</b></li><li class="navelem"><a href="structtilemap_1_1_drawable_tile_map.html">DrawableTileMap</a></li>
+    <li class="navelem"><a href="namespacetilemap.html">tilemap</a></li><li class="navelem"><a href="structtilemap_1_1_drawable_tile_map.html">DrawableTileMap</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>

@@ -1,0 +1,9 @@
+<map id="tilemap::ComponentTilemap" name="tilemap::ComponentTilemap">
+<area shape="rect" id="Node000001" title=" " alt="" coords="9,199,193,224"/>
+<area shape="rect" id="Node000002" href="$interface_i_component.html" title=" " alt="" coords="5,102,98,128"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="66,139,97,198,92,198,63,143"/>
+<area shape="rect" id="Node000003" href="$structtilemap_1_1_drawable_tile_map.html" title=" " alt="" coords="121,102,294,128"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="185,138,116,200,113,196,180,138"/>
+<area shape="rect" id="Node000004" href="$structtilemap_1_1_tile_set.html" title=" " alt="" coords="151,5,264,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="209,44,210,102,205,100,206,48"/>
+</map>

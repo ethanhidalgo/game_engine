@@ -1,0 +1,13 @@
+<map id="source/scripts/claw_script.d" name="source/scripts/claw_script.d">
+<area shape="rect" id="Node000001" title=" " alt="" coords="190,5,325,46"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,94,78,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,49,90,91,88,86,203,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="101,94,198,120"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="233,46,180,87,177,82,228,47"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="222,94,293,120"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="259,44,260,80,255,77,256,48"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="317,94,398,120"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="283,44,333,85,328,84,281,49"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="421,94,614,120"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="323,44,466,89,460,89,322,49"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="TextBox" name="TextBox">
+<area shape="rect" id="Node000001" title="Single line text input with a prompt on its left." alt="" coords="5,79,75,105"/>
+<area shape="rect" id="Node000002" href="$class_widget.html" title="All UI elements have the following." alt="" coords="9,5,71,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="42,45,43,79,37,78,38,48"/>
+</map>

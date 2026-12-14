@@ -117,45 +117,310 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('structgamestat
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a92c00558b33c5a7082cda6b3f136238e" id="r_a92c00558b33c5a7082cda6b3f136238e"><td class="memItemLeft"><a id="a92c00558b33c5a7082cda6b3f136238e" name="a92c00558b33c5a7082cda6b3f136238e"></a>
-void Set&#160;</td><td class="memItemRight"><b>T</b> (string key, T value)</td></tr>
-<tr class="memitem:a0666277ebd55cb56e1ccbbd48f92c51b" id="r_a0666277ebd55cb56e1ccbbd48f92c51b"><td class="memItemLeft"><a id="a0666277ebd55cb56e1ccbbd48f92c51b" name="a0666277ebd55cb56e1ccbbd48f92c51b"></a>
-T Get&#160;</td><td class="memItemRight"><b>T</b> (string key, T fallback=T.init)</td></tr>
-<tr class="memdesc:a0666277ebd55cb56e1ccbbd48f92c51b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns 'fallback' if the key doesn't exist. Throws if the type doesn't match. <br /></td></tr>
-<tr class="memitem:aa121ebd4eeaa6648ec8b7e7f6790aee4" id="r_aa121ebd4eeaa6648ec8b7e7f6790aee4"><td class="memItemLeft"><a id="aa121ebd4eeaa6648ec8b7e7f6790aee4" name="aa121ebd4eeaa6648ec8b7e7f6790aee4"></a>
-bool&#160;</td><td class="memItemRight"><b>Has</b> (string key)</td></tr>
-<tr class="memitem:a70f98de13cfe11c5be492f5e0fbc1859" id="r_a70f98de13cfe11c5be492f5e0fbc1859"><td class="memItemLeft"><a id="a70f98de13cfe11c5be492f5e0fbc1859" name="a70f98de13cfe11c5be492f5e0fbc1859"></a>
-void&#160;</td><td class="memItemRight"><b>Remove</b> (string key)</td></tr>
-<tr class="memitem:a3f23266b6b1c60693cc238387f19a6eb" id="r_a3f23266b6b1c60693cc238387f19a6eb"><td class="memItemLeft"><a id="a3f23266b6b1c60693cc238387f19a6eb" name="a3f23266b6b1c60693cc238387f19a6eb"></a>
-void&#160;</td><td class="memItemRight"><b>Clear</b> ()</td></tr>
-<tr class="memitem:a707a47b3764e399fb6cf1fe408c6110e" id="r_a707a47b3764e399fb6cf1fe408c6110e"><td class="memItemLeft"><a id="a707a47b3764e399fb6cf1fe408c6110e" name="a707a47b3764e399fb6cf1fe408c6110e"></a>
-void&#160;</td><td class="memItemRight"><b>SwitchScene</b> (string name)</td></tr>
-<tr class="memitem:a86956baeb8526485b40d4e0c49c5433a" id="r_a86956baeb8526485b40d4e0c49c5433a"><td class="memItemLeft"><a id="a86956baeb8526485b40d4e0c49c5433a" name="a86956baeb8526485b40d4e0c49c5433a"></a>
-void&#160;</td><td class="memItemRight"><b>NextScene</b> ()</td></tr>
-<tr class="memdesc:a86956baeb8526485b40d4e0c49c5433a"><td class="mdescLeft">&#160;</td><td class="mdescRight">After the last scene, the game quits. <br /></td></tr>
-<tr class="memitem:a93a72f52039ea182a7e3d0a5f9ffa412" id="r_a93a72f52039ea182a7e3d0a5f9ffa412"><td class="memItemLeft"><a id="a93a72f52039ea182a7e3d0a5f9ffa412" name="a93a72f52039ea182a7e3d0a5f9ffa412"></a>
-void&#160;</td><td class="memItemRight"><b>RestartScene</b> ()</td></tr>
-<tr class="memitem:a67ed351f5b77c3e624dfa46400353f02" id="r_a67ed351f5b77c3e624dfa46400353f02"><td class="memItemLeft"><a id="a67ed351f5b77c3e624dfa46400353f02" name="a67ed351f5b77c3e624dfa46400353f02"></a>
-string&#160;</td><td class="memItemRight"><b>CurrentScene</b> ()</td></tr>
-<tr class="memitem:a004339c1829c03b55f7323010e18f219" id="r_a004339c1829c03b55f7323010e18f219"><td class="memItemLeft"><a id="a004339c1829c03b55f7323010e18f219" name="a004339c1829c03b55f7323010e18f219"></a>
-string&#160;</td><td class="memItemRight"><b>StartingScene</b> ()</td></tr>
-<tr class="memitem:a981670d705a520d804f1d0b7dc1e2915" id="r_a981670d705a520d804f1d0b7dc1e2915"><td class="memItemLeft"><a id="a981670d705a520d804f1d0b7dc1e2915" name="a981670d705a520d804f1d0b7dc1e2915"></a>
-string[]&#160;</td><td class="memItemRight"><b>SceneNames</b> ()</td></tr>
-<tr class="memitem:aa70d408a80583309e2ee1a858073fe2c" id="r_aa70d408a80583309e2ee1a858073fe2c"><td class="memItemLeft"><a id="aa70d408a80583309e2ee1a858073fe2c" name="aa70d408a80583309e2ee1a858073fe2c"></a>
-void&#160;</td><td class="memItemRight"><b>Quit</b> ()</td></tr>
-<tr class="memitem:a9d009d7bccf629f3be88e576523f8694" id="r_a9d009d7bccf629f3be88e576523f8694"><td class="memItemLeft"><a id="a9d009d7bccf629f3be88e576523f8694" name="a9d009d7bccf629f3be88e576523f8694"></a>
-bool&#160;</td><td class="memItemRight"><b>QuitRequested</b> ()</td></tr>
+<tr class="memitem:a92c00558b33c5a7082cda6b3f136238e" id="r_a92c00558b33c5a7082cda6b3f136238e"><td class="memItemLeft">void <a class="el" href="sword__script_8d.html#abe423895e876d8b230ef0006fd20ef5e">Set</a>&#160;</td><td class="memItemRight"><a class="el" href="#a92c00558b33c5a7082cda6b3f136238e">T</a> (string key, T value)</td></tr>
+<tr class="memitem:a0666277ebd55cb56e1ccbbd48f92c51b" id="r_a0666277ebd55cb56e1ccbbd48f92c51b"><td class="memItemLeft">T Get&#160;</td><td class="memItemRight"><a class="el" href="#a0666277ebd55cb56e1ccbbd48f92c51b">T</a> (string key, T fallback=T.init)</td></tr>
+<tr class="memdesc:a0666277ebd55cb56e1ccbbd48f92c51b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns 'fallback' if the key doesn't exist. Throws if the type doesn't match.  <br /></td></tr>
+<tr class="memitem:aa121ebd4eeaa6648ec8b7e7f6790aee4" id="r_aa121ebd4eeaa6648ec8b7e7f6790aee4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa121ebd4eeaa6648ec8b7e7f6790aee4">Has</a> (string key)</td></tr>
+<tr class="memitem:a70f98de13cfe11c5be492f5e0fbc1859" id="r_a70f98de13cfe11c5be492f5e0fbc1859"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a70f98de13cfe11c5be492f5e0fbc1859">Remove</a> (string key)</td></tr>
+<tr class="memitem:a3f23266b6b1c60693cc238387f19a6eb" id="r_a3f23266b6b1c60693cc238387f19a6eb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3f23266b6b1c60693cc238387f19a6eb">Clear</a> ()</td></tr>
+<tr class="memitem:a707a47b3764e399fb6cf1fe408c6110e" id="r_a707a47b3764e399fb6cf1fe408c6110e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a707a47b3764e399fb6cf1fe408c6110e">SwitchScene</a> (string name)</td></tr>
+<tr class="memitem:a86956baeb8526485b40d4e0c49c5433a" id="r_a86956baeb8526485b40d4e0c49c5433a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a86956baeb8526485b40d4e0c49c5433a">NextScene</a> ()</td></tr>
+<tr class="memdesc:a86956baeb8526485b40d4e0c49c5433a"><td class="mdescLeft">&#160;</td><td class="mdescRight">After the last scene, the game quits.  <br /></td></tr>
+<tr class="memitem:a93a72f52039ea182a7e3d0a5f9ffa412" id="r_a93a72f52039ea182a7e3d0a5f9ffa412"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a93a72f52039ea182a7e3d0a5f9ffa412">RestartScene</a> ()</td></tr>
+<tr class="memitem:a67ed351f5b77c3e624dfa46400353f02" id="r_a67ed351f5b77c3e624dfa46400353f02"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a67ed351f5b77c3e624dfa46400353f02">CurrentScene</a> ()</td></tr>
+<tr class="memitem:a004339c1829c03b55f7323010e18f219" id="r_a004339c1829c03b55f7323010e18f219"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a004339c1829c03b55f7323010e18f219">StartingScene</a> ()</td></tr>
+<tr class="memitem:a981670d705a520d804f1d0b7dc1e2915" id="r_a981670d705a520d804f1d0b7dc1e2915"><td class="memItemLeft">string[]&#160;</td><td class="memItemRight"><a class="el" href="#a981670d705a520d804f1d0b7dc1e2915">SceneNames</a> ()</td></tr>
+<tr class="memitem:aa70d408a80583309e2ee1a858073fe2c" id="r_aa70d408a80583309e2ee1a858073fe2c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa70d408a80583309e2ee1a858073fe2c">Quit</a> ()</td></tr>
+<tr class="memitem:a9d009d7bccf629f3be88e576523f8694" id="r_a9d009d7bccf629f3be88e576523f8694"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9d009d7bccf629f3be88e576523f8694">QuitRequested</a> ()</td></tr>
 <tr class="memitem:a18371612821deed0eac23bfca21c027f" id="r_a18371612821deed0eac23bfca21c027f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a18371612821deed0eac23bfca21c027f">SetSequence</a> (string[] sequence, string startingScene)</td></tr>
-<tr class="memitem:a82559d9e66ed51622576cab63195773c" id="r_a82559d9e66ed51622576cab63195773c"><td class="memItemLeft"><a id="a82559d9e66ed51622576cab63195773c" name="a82559d9e66ed51622576cab63195773c"></a>
-void&#160;</td><td class="memItemRight"><b>Initialize</b> (string startingScene, string[] sceneNames)</td></tr>
-<tr class="memitem:a715ff3dbe4e211bbdac68e0d7134f6de" id="r_a715ff3dbe4e211bbdac68e0d7134f6de"><td class="memItemLeft"><a id="a715ff3dbe4e211bbdac68e0d7134f6de" name="a715ff3dbe4e211bbdac68e0d7134f6de"></a>
-bool&#160;</td><td class="memItemRight"><b>TakeSceneRequest</b> (out string name)</td></tr>
-<tr class="memitem:a4eccdd61481be8f217b2a3859ad34593" id="r_a4eccdd61481be8f217b2a3859ad34593"><td class="memItemLeft"><a id="a4eccdd61481be8f217b2a3859ad34593" name="a4eccdd61481be8f217b2a3859ad34593"></a>
-void&#160;</td><td class="memItemRight"><b>SetCurrentScene</b> (string name)</td></tr>
+<tr class="memitem:a82559d9e66ed51622576cab63195773c" id="r_a82559d9e66ed51622576cab63195773c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a82559d9e66ed51622576cab63195773c">Initialize</a> (string startingScene, string[] sceneNames)</td></tr>
+<tr class="memitem:a715ff3dbe4e211bbdac68e0d7134f6de" id="r_a715ff3dbe4e211bbdac68e0d7134f6de"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a715ff3dbe4e211bbdac68e0d7134f6de">TakeSceneRequest</a> (out string name)</td></tr>
+<tr class="memitem:a4eccdd61481be8f217b2a3859ad34593" id="r_a4eccdd61481be8f217b2a3859ad34593"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4eccdd61481be8f217b2a3859ad34593">SetCurrentScene</a> (string name)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Data and scene controls shared by all scripts. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a3f23266b6b1c60693cc238387f19a6eb" name="a3f23266b6b1c60693cc238387f19a6eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f23266b6b1c60693cc238387f19a6eb">&#9670;&#160;</a></span>Clear()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gamestate::GameState::Clear </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a67ed351f5b77c3e624dfa46400353f02" name="a67ed351f5b77c3e624dfa46400353f02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67ed351f5b77c3e624dfa46400353f02">&#9670;&#160;</a></span>CurrentScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">string gamestate::GameState::CurrentScene </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa121ebd4eeaa6648ec8b7e7f6790aee4" name="aa121ebd4eeaa6648ec8b7e7f6790aee4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa121ebd4eeaa6648ec8b7e7f6790aee4">&#9670;&#160;</a></span>Has()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool gamestate::GameState::Has </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>key</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a82559d9e66ed51622576cab63195773c" name="a82559d9e66ed51622576cab63195773c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82559d9e66ed51622576cab63195773c">&#9670;&#160;</a></span>Initialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gamestate::GameState::Initialize </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>startingScene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string[]</td>          <td class="paramname"><span class="paramname"><em>sceneNames</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a86956baeb8526485b40d4e0c49c5433a" name="a86956baeb8526485b40d4e0c49c5433a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86956baeb8526485b40d4e0c49c5433a">&#9670;&#160;</a></span>NextScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gamestate::GameState::NextScene </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>After the last scene, the game quits. </p>
+
+</div>
+</div>
+<a id="aa70d408a80583309e2ee1a858073fe2c" name="aa70d408a80583309e2ee1a858073fe2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa70d408a80583309e2ee1a858073fe2c">&#9670;&#160;</a></span>Quit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gamestate::GameState::Quit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9d009d7bccf629f3be88e576523f8694" name="a9d009d7bccf629f3be88e576523f8694"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d009d7bccf629f3be88e576523f8694">&#9670;&#160;</a></span>QuitRequested()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool gamestate::GameState::QuitRequested </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a70f98de13cfe11c5be492f5e0fbc1859" name="a70f98de13cfe11c5be492f5e0fbc1859"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70f98de13cfe11c5be492f5e0fbc1859">&#9670;&#160;</a></span>Remove()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gamestate::GameState::Remove </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>key</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a93a72f52039ea182a7e3d0a5f9ffa412" name="a93a72f52039ea182a7e3d0a5f9ffa412"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93a72f52039ea182a7e3d0a5f9ffa412">&#9670;&#160;</a></span>RestartScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gamestate::GameState::RestartScene </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a981670d705a520d804f1d0b7dc1e2915" name="a981670d705a520d804f1d0b7dc1e2915"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a981670d705a520d804f1d0b7dc1e2915">&#9670;&#160;</a></span>SceneNames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">string[] gamestate::GameState::SceneNames </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4eccdd61481be8f217b2a3859ad34593" name="a4eccdd61481be8f217b2a3859ad34593"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4eccdd61481be8f217b2a3859ad34593">&#9670;&#160;</a></span>SetCurrentScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gamestate::GameState::SetCurrentScene </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a18371612821deed0eac23bfca21c027f" name="a18371612821deed0eac23bfca21c027f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a18371612821deed0eac23bfca21c027f">&#9670;&#160;</a></span>SetSequence()</h2>
 
@@ -186,8 +451,143 @@ void&#160;</td><td class="memItemRight"><b>SetCurrentScene</b> (string name)</td
 
 </div>
 </div>
+<a id="a004339c1829c03b55f7323010e18f219" name="a004339c1829c03b55f7323010e18f219"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a004339c1829c03b55f7323010e18f219">&#9670;&#160;</a></span>StartingScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">string gamestate::GameState::StartingScene </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a707a47b3764e399fb6cf1fe408c6110e" name="a707a47b3764e399fb6cf1fe408c6110e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a707a47b3764e399fb6cf1fe408c6110e">&#9670;&#160;</a></span>SwitchScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void gamestate::GameState::SwitchScene </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0666277ebd55cb56e1ccbbd48f92c51b" name="a0666277ebd55cb56e1ccbbd48f92c51b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0666277ebd55cb56e1ccbbd48f92c51b">&#9670;&#160;</a></span>T() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T Get gamestate::GameState::T </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>key</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>fallback</em></span><span class="paramdefsep"> = </span><span class="paramdefval">T.init</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns 'fallback' if the key doesn't exist. Throws if the type doesn't match. </p>
+
+</div>
+</div>
+<a id="a92c00558b33c5a7082cda6b3f136238e" name="a92c00558b33c5a7082cda6b3f136238e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92c00558b33c5a7082cda6b3f136238e">&#9670;&#160;</a></span>T() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="sword__script_8d.html#abe423895e876d8b230ef0006fd20ef5e">Set</a> gamestate::GameState::T </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>key</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a715ff3dbe4e211bbdac68e0d7134f6de" name="a715ff3dbe4e211bbdac68e0d7134f6de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a715ff3dbe4e211bbdac68e0d7134f6de">&#9670;&#160;</a></span>TakeSceneRequest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool gamestate::GameState::TakeSceneRequest </td>
+          <td>(</td>
+          <td class="paramtype">out string</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>source/<b>gamestate.d</b></li>
+<li>source/<a class="el" href="gamestate_8d.html">gamestate.d</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -202,7 +602,7 @@ void&#160;</td><td class="memItemRight"><b>SetCurrentScene</b> (string name)</td
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>gamestate</b></li><li class="navelem"><a href="structgamestate_1_1_game_state.html">GameState</a></li>
+    <li class="navelem"><a href="namespacegamestate.html">gamestate</a></li><li class="navelem"><a href="structgamestate_1_1_game_state.html">GameState</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>

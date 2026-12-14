@@ -115,45 +115,331 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_game_ap
 Collaboration diagram for GameApplication:</div>
 <div class="dyncontent">
 <div class="center"><img src="struct_game_application__coll__graph.png" border="0" usemap="#a_game_application_coll__map" loading="lazy" alt="Collaboration graph"/></div>
-<!-- MAP 0 -->
+<map name="a_game_application_coll__map" id="a_game_application_coll__map">
+<area shape="rect" title=" " alt="" coords="5,295,126,321"/>
+<area shape="rect" href="struct_scene.html" title=" " alt="" coords="180,199,239,224"/>
+<area shape="poly" title=" " alt="" coords="181,235,85,297,83,292,177,231"/>
+<area shape="rect" href="struct_scene_tree.html" title=" " alt="" coords="185,102,269,128"/>
+<area shape="poly" title=" " alt="" coords="216,140,214,152,211,199,206,197,209,151,213,144"/>
+<area shape="rect" href="struct_resource_manager.html" title=" " alt="" coords="20,5,148,31"/>
+<area shape="poly" title=" " alt="" coords="74,48,63,95,51,152,49,193,53,233,65,295,60,295,48,234,44,193,46,151,58,94,76,43"/>
+<area shape="poly" title=" " alt="" coords="84,44,91,86,96,107,105,126,123,149,144,168,188,197,182,199,140,172,119,152,101,129,91,109,85,87,83,49"/>
+<area shape="poly" title=" " alt="" coords="112,38,167,76,208,101,203,102,164,80,112,43"/>
+<area shape="rect" href="struct_scene_tree_1_1_pending_parent.html" title=" " alt="" coords="172,5,349,31"/>
+<area shape="poly" title=" " alt="" coords="252,44,233,103,229,100,249,48"/>
+<area shape="rect" href="interface_i_script.html" title=" " alt="" coords="293,102,352,128"/>
+<area shape="poly" title=" " alt="" coords="316,140,308,161,295,177,268,195,240,206,238,201,266,190,292,173,303,158,312,144"/>
+<area shape="rect" href="struct_sound.html" title=" " alt="" coords="422,102,480,128"/>
+<area shape="poly" title=" " alt="" coords="442,140,430,161,414,177,381,190,334,199,240,210,239,205,333,194,380,184,411,172,426,158,438,144"/>
+</map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:abe84b496051f1d68bfca250529c59ef8" id="r_abe84b496051f1d68bfca250529c59ef8"><td class="memItemLeft"><a id="abe84b496051f1d68bfca250529c59ef8" name="abe84b496051f1d68bfca250529c59ef8"></a>
-&#160;</td><td class="memItemRight"><b>this</b> (string title, string[] args)</td></tr>
-<tr class="memitem:a7cfcd90e7be9a8a1e7ca1b29220bcfe0" id="r_a7cfcd90e7be9a8a1e7ca1b29220bcfe0"><td class="memItemLeft"><a id="a7cfcd90e7be9a8a1e7ca1b29220bcfe0" name="a7cfcd90e7be9a8a1e7ca1b29220bcfe0"></a>
-bool&#160;</td><td class="memItemRight"><b>ApplySceneRequest</b> ()</td></tr>
-<tr class="memdesc:a7cfcd90e7be9a8a1e7ca1b29220bcfe0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the requested scene, if any. Returns true if the scene changed. <br /></td></tr>
-<tr class="memitem:a587f67ea3b8d8dd4950163608c9189bb" id="r_a587f67ea3b8d8dd4950163608c9189bb"><td class="memItemLeft"><a id="a587f67ea3b8d8dd4950163608c9189bb" name="a587f67ea3b8d8dd4950163608c9189bb"></a>
-void&#160;</td><td class="memItemRight"><b>Input</b> ()</td></tr>
-<tr class="memitem:a8879191af8b4f27f1e4433d36db473d8" id="r_a8879191af8b4f27f1e4433d36db473d8"><td class="memItemLeft"><a id="a8879191af8b4f27f1e4433d36db473d8" name="a8879191af8b4f27f1e4433d36db473d8"></a>
-void&#160;</td><td class="memItemRight"><b>Update</b> ()</td></tr>
-<tr class="memitem:abaa232c34522e02e667937bcc88fd16a" id="r_abaa232c34522e02e667937bcc88fd16a"><td class="memItemLeft"><a id="abaa232c34522e02e667937bcc88fd16a" name="abaa232c34522e02e667937bcc88fd16a"></a>
-void&#160;</td><td class="memItemRight"><b>Render</b> ()</td></tr>
-<tr class="memitem:a4687abf6f19db40be68742574f17895b" id="r_a4687abf6f19db40be68742574f17895b"><td class="memItemLeft"><a id="a4687abf6f19db40be68742574f17895b" name="a4687abf6f19db40be68742574f17895b"></a>
-bool&#160;</td><td class="memItemRight"><b>AdvanceFrame</b> (ulong elapsed)</td></tr>
-<tr class="memdesc:a4687abf6f19db40be68742574f17895b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the scene changed during this frame. <br /></td></tr>
-<tr class="memitem:a6a248734231421a03d6a24b647b8c5b9" id="r_a6a248734231421a03d6a24b647b8c5b9"><td class="memItemLeft"><a id="a6a248734231421a03d6a24b647b8c5b9" name="a6a248734231421a03d6a24b647b8c5b9"></a>
-void&#160;</td><td class="memItemRight"><b>RunLoop</b> ()</td></tr>
+<tr class="memitem:abe84b496051f1d68bfca250529c59ef8" id="r_abe84b496051f1d68bfca250529c59ef8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abe84b496051f1d68bfca250529c59ef8">this</a> (string title, string[] args)</td></tr>
+<tr class="memitem:a7cfcd90e7be9a8a1e7ca1b29220bcfe0" id="r_a7cfcd90e7be9a8a1e7ca1b29220bcfe0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7cfcd90e7be9a8a1e7ca1b29220bcfe0">ApplySceneRequest</a> ()</td></tr>
+<tr class="memdesc:a7cfcd90e7be9a8a1e7ca1b29220bcfe0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the requested scene, if any. Returns true if the scene changed.  <br /></td></tr>
+<tr class="memitem:a587f67ea3b8d8dd4950163608c9189bb" id="r_a587f67ea3b8d8dd4950163608c9189bb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a587f67ea3b8d8dd4950163608c9189bb">Input</a> ()</td></tr>
+<tr class="memitem:a8879191af8b4f27f1e4433d36db473d8" id="r_a8879191af8b4f27f1e4433d36db473d8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8879191af8b4f27f1e4433d36db473d8">Update</a> ()</td></tr>
+<tr class="memitem:abaa232c34522e02e667937bcc88fd16a" id="r_abaa232c34522e02e667937bcc88fd16a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abaa232c34522e02e667937bcc88fd16a">Render</a> ()</td></tr>
+<tr class="memitem:a4687abf6f19db40be68742574f17895b" id="r_a4687abf6f19db40be68742574f17895b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4687abf6f19db40be68742574f17895b">AdvanceFrame</a> (ulong elapsed)</td></tr>
+<tr class="memdesc:a4687abf6f19db40be68742574f17895b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the scene changed during this frame.  <br /></td></tr>
+<tr class="memitem:a6a248734231421a03d6a24b647b8c5b9" id="r_a6a248734231421a03d6a24b647b8c5b9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6a248734231421a03d6a24b647b8c5b9">RunLoop</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a0d50be8584f86335d34f99f89784f778" id="r_a0d50be8584f86335d34f99f89784f778"><td class="memItemLeft"><a id="a0d50be8584f86335d34f99f89784f778" name="a0d50be8584f86335d34f99f89784f778"></a>
-string[string]&#160;</td><td class="memItemRight"><b>mSceneFiles</b></td></tr>
-<tr class="memitem:a44f15881884d0e94358ad0f52154d645" id="r_a44f15881884d0e94358ad0f52154d645"><td class="memItemLeft"><a id="a44f15881884d0e94358ad0f52154d645" name="a44f15881884d0e94358ad0f52154d645"></a>
-<a class="el" href="struct_scene.html">Scene</a> *&#160;</td><td class="memItemRight"><b>mActiveScene</b> =null</td></tr>
-<tr class="memitem:a23382968a1d45e0e7e0ed8e732811adb" id="r_a23382968a1d45e0e7e0ed8e732811adb"><td class="memItemLeft"><a id="a23382968a1d45e0e7e0ed8e732811adb" name="a23382968a1d45e0e7e0ed8e732811adb"></a>
-SDL_Renderer *&#160;</td><td class="memItemRight"><b>mRenderer</b> =null</td></tr>
-<tr class="memitem:a6f84d43f6ad746fb7d39b8008ac2b8fa" id="r_a6f84d43f6ad746fb7d39b8008ac2b8fa"><td class="memItemLeft"><a id="a6f84d43f6ad746fb7d39b8008ac2b8fa" name="a6f84d43f6ad746fb7d39b8008ac2b8fa"></a>
-SDL_Window *&#160;</td><td class="memItemRight"><b>mWindow</b> =null</td></tr>
-<tr class="memitem:a912f8166766ec9f920dbeb89d8979c2e" id="r_a912f8166766ec9f920dbeb89d8979c2e"><td class="memItemLeft"><a id="a912f8166766ec9f920dbeb89d8979c2e" name="a912f8166766ec9f920dbeb89d8979c2e"></a>
-<a class="el" href="struct_resource_manager.html">ResourceManager</a> *&#160;</td><td class="memItemRight"><b>mManager</b> =null</td></tr>
-<tr class="memitem:a1da1b3c0e4fd043eba42c78fdcc387bb" id="r_a1da1b3c0e4fd043eba42c78fdcc387bb"><td class="memItemLeft"><a id="a1da1b3c0e4fd043eba42c78fdcc387bb" name="a1da1b3c0e4fd043eba42c78fdcc387bb"></a>
-int&#160;</td><td class="memItemRight"><b>mWindowWidth</b></td></tr>
-<tr class="memitem:ad1391a7e936837e70feddec93b4c8e94" id="r_ad1391a7e936837e70feddec93b4c8e94"><td class="memItemLeft"><a id="ad1391a7e936837e70feddec93b4c8e94" name="ad1391a7e936837e70feddec93b4c8e94"></a>
-int&#160;</td><td class="memItemRight"><b>mWindowHeight</b></td></tr>
+<tr class="memitem:a0d50be8584f86335d34f99f89784f778" id="r_a0d50be8584f86335d34f99f89784f778"><td class="memItemLeft">string[string]&#160;</td><td class="memItemRight"><a class="el" href="#a0d50be8584f86335d34f99f89784f778">mSceneFiles</a></td></tr>
+<tr class="memitem:a44f15881884d0e94358ad0f52154d645" id="r_a44f15881884d0e94358ad0f52154d645"><td class="memItemLeft"><a class="el" href="struct_scene.html">Scene</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a44f15881884d0e94358ad0f52154d645">mActiveScene</a> =null</td></tr>
+<tr class="memitem:a23382968a1d45e0e7e0ed8e732811adb" id="r_a23382968a1d45e0e7e0ed8e732811adb"><td class="memItemLeft">SDL_Renderer *&#160;</td><td class="memItemRight"><a class="el" href="#a23382968a1d45e0e7e0ed8e732811adb">mRenderer</a> =null</td></tr>
+<tr class="memitem:a6f84d43f6ad746fb7d39b8008ac2b8fa" id="r_a6f84d43f6ad746fb7d39b8008ac2b8fa"><td class="memItemLeft">SDL_Window *&#160;</td><td class="memItemRight"><a class="el" href="#a6f84d43f6ad746fb7d39b8008ac2b8fa">mWindow</a> =null</td></tr>
+<tr class="memitem:a912f8166766ec9f920dbeb89d8979c2e" id="r_a912f8166766ec9f920dbeb89d8979c2e"><td class="memItemLeft"><a class="el" href="struct_resource_manager.html">ResourceManager</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a912f8166766ec9f920dbeb89d8979c2e">mManager</a> =null</td></tr>
+<tr class="memitem:a1da1b3c0e4fd043eba42c78fdcc387bb" id="r_a1da1b3c0e4fd043eba42c78fdcc387bb"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1da1b3c0e4fd043eba42c78fdcc387bb">mWindowWidth</a></td></tr>
+<tr class="memitem:ad1391a7e936837e70feddec93b4c8e94" id="r_ad1391a7e936837e70feddec93b4c8e94"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ad1391a7e936837e70feddec93b4c8e94">mWindowHeight</a></td></tr>
 </table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="abe84b496051f1d68bfca250529c59ef8" name="abe84b496051f1d68bfca250529c59ef8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe84b496051f1d68bfca250529c59ef8">&#9670;&#160;</a></span>this()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">GameApplication::this </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>title</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string[]</td>          <td class="paramname"><span class="paramname"><em>args</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a4687abf6f19db40be68742574f17895b" name="a4687abf6f19db40be68742574f17895b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4687abf6f19db40be68742574f17895b">&#9670;&#160;</a></span>AdvanceFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GameApplication::AdvanceFrame </td>
+          <td>(</td>
+          <td class="paramtype">ulong</td>          <td class="paramname"><span class="paramname"><em>elapsed</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns true if the scene changed during this frame. </p>
+
+</div>
+</div>
+<a id="a7cfcd90e7be9a8a1e7ca1b29220bcfe0" name="a7cfcd90e7be9a8a1e7ca1b29220bcfe0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cfcd90e7be9a8a1e7ca1b29220bcfe0">&#9670;&#160;</a></span>ApplySceneRequest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GameApplication::ApplySceneRequest </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Loads the requested scene, if any. Returns true if the scene changed. </p>
+
+</div>
+</div>
+<a id="a587f67ea3b8d8dd4950163608c9189bb" name="a587f67ea3b8d8dd4950163608c9189bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a587f67ea3b8d8dd4950163608c9189bb">&#9670;&#160;</a></span>Input()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GameApplication::Input </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abaa232c34522e02e667937bcc88fd16a" name="abaa232c34522e02e667937bcc88fd16a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abaa232c34522e02e667937bcc88fd16a">&#9670;&#160;</a></span>Render()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GameApplication::Render </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6a248734231421a03d6a24b647b8c5b9" name="a6a248734231421a03d6a24b647b8c5b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a248734231421a03d6a24b647b8c5b9">&#9670;&#160;</a></span>RunLoop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GameApplication::RunLoop </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8879191af8b4f27f1e4433d36db473d8" name="a8879191af8b4f27f1e4433d36db473d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8879191af8b4f27f1e4433d36db473d8">&#9670;&#160;</a></span>Update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GameApplication::Update </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a44f15881884d0e94358ad0f52154d645" name="a44f15881884d0e94358ad0f52154d645"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44f15881884d0e94358ad0f52154d645">&#9670;&#160;</a></span>mActiveScene</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_scene.html">Scene</a>* GameApplication::mActiveScene =null</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a912f8166766ec9f920dbeb89d8979c2e" name="a912f8166766ec9f920dbeb89d8979c2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a912f8166766ec9f920dbeb89d8979c2e">&#9670;&#160;</a></span>mManager</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_resource_manager.html">ResourceManager</a>* GameApplication::mManager =null</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a23382968a1d45e0e7e0ed8e732811adb" name="a23382968a1d45e0e7e0ed8e732811adb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23382968a1d45e0e7e0ed8e732811adb">&#9670;&#160;</a></span>mRenderer</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SDL_Renderer* GameApplication::mRenderer =null</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0d50be8584f86335d34f99f89784f778" name="a0d50be8584f86335d34f99f89784f778"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d50be8584f86335d34f99f89784f778">&#9670;&#160;</a></span>mSceneFiles</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">string [string] GameApplication::mSceneFiles</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6f84d43f6ad746fb7d39b8008ac2b8fa" name="a6f84d43f6ad746fb7d39b8008ac2b8fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f84d43f6ad746fb7d39b8008ac2b8fa">&#9670;&#160;</a></span>mWindow</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SDL_Window* GameApplication::mWindow =null</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad1391a7e936837e70feddec93b4c8e94" name="ad1391a7e936837e70feddec93b4c8e94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1391a7e936837e70feddec93b4c8e94">&#9670;&#160;</a></span>mWindowHeight</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GameApplication::mWindowHeight</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1da1b3c0e4fd043eba42c78fdcc387bb" name="a1da1b3c0e4fd043eba42c78fdcc387bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1da1b3c0e4fd043eba42c78fdcc387bb">&#9670;&#160;</a></span>mWindowWidth</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GameApplication::mWindowWidth</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li>source/<a class="el" href="gameapplication_8d.html">gameapplication.d</a></li>
 </ul>

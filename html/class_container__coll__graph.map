@@ -1,0 +1,8 @@
+<map id="Container" name="Container">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,215,83,241"/>
+<area shape="rect" id="Node000002" href="$class_widget.html" title="All UI elements have the following." alt="" coords="13,131,75,157"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="46,171,47,215,41,214,42,174"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="91,134,102,144,93,153,77,155,75,150,91,148,97,144,91,139"/>
+<area shape="rect" id="Node000003" href="$struct_color.html" title=" " alt="" coords="18,5,70,31"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="45,44,47,131,41,131,43,49"/>
+</map>

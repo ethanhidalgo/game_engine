@@ -1,0 +1,8 @@
+<map id="TextBox" name="TextBox">
+<area shape="rect" id="Node000001" title="Single line text input with a prompt on its left." alt="" coords="5,215,75,241"/>
+<area shape="rect" id="Node000002" href="$class_widget.html" title="All UI elements have the following." alt="" coords="9,131,71,157"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="42,171,43,215,37,214,38,174"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="87,134,98,144,89,153,73,155,71,150,87,148,93,144,87,139"/>
+<area shape="rect" id="Node000003" href="$struct_color.html" title=" " alt="" coords="14,5,66,31"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="41,44,43,131,37,131,39,49"/>
+</map>

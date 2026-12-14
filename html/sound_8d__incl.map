@@ -1,0 +1,9 @@
+<map id="source/sound.d" name="source/sound.d">
+<area shape="rect" id="Node000001" title=" " alt="" coords="90,5,201,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,86,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,31,76,72,73,67,126,32"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="110,79,181,105"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,29,148,64,143,62,144,33"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="205,79,280,105"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="163,29,217,70,212,70,161,34"/>
+</map>

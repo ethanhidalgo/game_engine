@@ -1,6 +1,9 @@
 var searchData=
 [
-  ['t_0',['T',['../structgamestate_1_1_game_state.html#a0666277ebd55cb56e1ccbbd48f92c51b',1,'gamestate::GameState']]],
-  ['this_1',['this',['../structtilemap_1_1_drawable_tile_map.html#a90b5f59b2adfc3c52bdcfad8ce81e052',1,'tilemap::DrawableTileMap::this()'],['../classtilemap_1_1_component_tilemap.html#a0b5df8df4539dd4cd5e699ce2e8380bc',1,'tilemap::ComponentTilemap::this()'],['../struct_gui_state.html#a337ce5510a8fed4bce421bd8c6ca8b54',1,'GuiState::this()'],['../class_text_box.html#ab42458d21bba7af68ff7fdec05af59b8',1,'TextBox::this()']]],
-  ['typeof_2',['typeof',['../class_widget.html#ac253d0cd0067a51c1da2881864e8b78d',1,'Widget']]]
+  ['main_0',['main',['../sequencer_2source_2app_8d.html#acdef7a1fd863a6d3770c1268cb06add3',1,'main():&#160;app.d'],['../tile__drawer_2source_2app_8d.html#aa8e34c27d8d5f429eecfe712533c79f9',1,'main(string[] args):&#160;app.d']]],
+  ['makepaintwindow_1',['MakePaintWindow',['../namespacewindow.html#a81069e449c5c095d658a2e895fba8267',1,'window']]],
+  ['makerotate_2',['MakeRotate',['../matrix_8d.html#a5b5b56e0276ed4cdb112489e7ddab32e',1,'matrix.d']]],
+  ['makescale_3',['MakeScale',['../matrix_8d.html#a8b7adff06395d8aa442b826ff342d516',1,'matrix.d']]],
+  ['maketranslate_4',['MakeTranslate',['../matrix_8d.html#a88e4470dd27067823b2a749faa6ab1e9',1,'matrix.d']]],
+  ['moveabsoluteposition_5',['MoveAbsolutePosition',['../class_widget.html#a38ec72f379e1733b81e2697dbba68991',1,'Widget']]]
 ];

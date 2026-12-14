@@ -1,0 +1,8 @@
+<map id="ButtonToggle" name="ButtonToggle">
+<area shape="rect" id="Node000001" title="A Button that can be checked on/off." alt="" coords="5,215,103,241"/>
+<area shape="rect" id="Node000002" href="$class_widget.html" title="All UI elements have the following." alt="" coords="23,131,85,157"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="56,171,57,215,51,214,52,174"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="101,134,112,144,103,153,87,155,85,150,101,148,107,144,101,139"/>
+<area shape="rect" id="Node000003" href="$struct_color.html" title=" " alt="" coords="28,5,80,31"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="55,44,57,131,51,130,53,49"/>
+</map>

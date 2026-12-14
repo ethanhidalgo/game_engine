@@ -2,8 +2,25 @@ var classtilemap_1_1_component_tilemap =
 [
     [ "this", "classtilemap_1_1_component_tilemap.html#a0b5df8df4539dd4cd5e699ce2e8380bc", null ],
     [ "CellRect", "classtilemap_1_1_component_tilemap.html#a8c11a513a0afebb6e9ae51743842201b", null ],
+    [ "EntranceRect", "classtilemap_1_1_component_tilemap.html#a07b68675126d13b96a07b518c95a31e8", null ],
+    [ "ExitRect", "classtilemap_1_1_component_tilemap.html#ab66b6f282e3324db6bf7f8cbefe56ce0", null ],
     [ "GetFlagsAt", "classtilemap_1_1_component_tilemap.html#a9be680596f1f742747bf3e7d4ca77418", null ],
     [ "GetFlagsInRect", "classtilemap_1_1_component_tilemap.html#a6f1270fd373f35e99e1334da1d3940bc", null ],
+    [ "GetTileAt", "classtilemap_1_1_component_tilemap.html#acaa3750687448b1401590cd7c768db0c", null ],
+    [ "HasEntrance", "classtilemap_1_1_component_tilemap.html#a37b821fe58d609ee7426bfdd1552b165", null ],
+    [ "HasExit", "classtilemap_1_1_component_tilemap.html#a5580ceb9f811ec06bb4fa42faad52dbe", null ],
     [ "LoadEntranceExit", "classtilemap_1_1_component_tilemap.html#ad1cc1d0e53a2ebce82a672abef080b79", null ],
-    [ "OverlapsExit", "classtilemap_1_1_component_tilemap.html#afba284f32b2756f06694095a6c9a1f27", null ]
+    [ "OverlapsExit", "classtilemap_1_1_component_tilemap.html#afba284f32b2756f06694095a6c9a1f27", null ],
+    [ "PixelHeight", "classtilemap_1_1_component_tilemap.html#a247aeb97c4ec85850060944a81c74390", null ],
+    [ "PixelWidth", "classtilemap_1_1_component_tilemap.html#a9e011f1fa6d54fa9b6c0973af63824cb", null ],
+    [ "Render", "classtilemap_1_1_component_tilemap.html#abdca1120d340c64da55d72bd024e605a", null ],
+    [ "RenderForeground", "classtilemap_1_1_component_tilemap.html#a78dcaf4be05f5b4086f307facc5aa970", null ],
+    [ "Update", "classtilemap_1_1_component_tilemap.html#ab00ff0e421a49181cfba8d4d32dccd2f", null ],
+    [ "mEntranceX", "classtilemap_1_1_component_tilemap.html#a990b2bf97e9217b67b5ffd32b61b7010", null ],
+    [ "mEntranceY", "classtilemap_1_1_component_tilemap.html#a704739350e625adbdf2336e38b1f8f9f", null ],
+    [ "mExitX", "classtilemap_1_1_component_tilemap.html#af23afaef25c0700fea016db7c116be8a", null ],
+    [ "mExitY", "classtilemap_1_1_component_tilemap.html#a44fca6981fff65a76d9a5bcc4c413054", null ],
+    [ "mFilename", "classtilemap_1_1_component_tilemap.html#a91752874bf02fca8edbf08f81fc29563", null ],
+    [ "mMap", "classtilemap_1_1_component_tilemap.html#ad1a328c6ab6286ce2f57367482ba081e", null ],
+    [ "mVoidColor", "classtilemap_1_1_component_tilemap.html#a574db93288bc165f75f8765770115721", null ]
 ];

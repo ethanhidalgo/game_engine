@@ -1,0 +1,11 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$interface_i_component.html" title=" " alt="" coords="5,80,98,106"/>
+<area shape="rect" id="Node000001" href="$class_component_collision.html" title=" " alt="" coords="169,5,307,31"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="85,70,145,40,179,30,175,33,147,45,88,74"/>
+<area shape="rect" id="Node000002" href="$class_component_texture.html" title="A sprite described by a metadata file. A static sprite has a single frame." alt="" coords="172,55,304,80"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="113,82,174,75,169,78,114,87"/>
+<area shape="rect" id="Node000003" href="$class_component_transform.html" title=" " alt="" coords="164,104,312,130"/>
+<area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="113,98,166,106,161,108,113,103"/>
+<area shape="rect" id="Node000004" href="$classtilemap_1_1_component_tilemap.html" title=" " alt="" coords="146,153,330,179"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="88,111,147,140,180,153,175,153,145,145,87,117"/>
+</map>

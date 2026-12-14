@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['event_0',['Event',['../class_event.html',1,'']]]
+  ['entityinfo_0',['EntityInfo',['../struct_entity_info.html',1,'']]],
+  ['event_1',['Event',['../class_event.html',1,'']]]
 ];
