@@ -23,7 +23,8 @@
 	<p><a href="https://ethanhidalgo.github.io/game_engine/Engine.zip">Download Engine and Game</a></p>
 	<h2>Post Mortem</h2>
 	<p>
-		I think a fair bit went well. In the scope of top down games with tilemaps, Gadget can handle pretty much anything.
+		I think a fair bit went well. In the scope of top down games with tilemaps, Gadget can handle pretty much anything
+		(with a fair bit of finagling).
 		The tooling does a decent job of speeding up the incredibly common actions of attaching scripts to objects, drawing
 		tilemaps, deciding the starting placements of entities in a scene, and decided an order of scenes, while still
 		giving the scripts the full freedom to implement various gameplay features.
@@ -31,12 +32,15 @@
 	<p>
 		If given another 8 weeks, the following would be my main priorities: Add the ability to undo commands to all of the 
 		tooling. There were several times even in the short development of Trek where I wish I could've easily undone a click instead
-		of going back to the tileset palette to find the one I just overwrote. The next feature would be getting Gadget to run in the
-		browser. As a portfolio piece, it would be way more effective to get the audience right into gameplay rather than having to 
-		set up their environment. Also the act of making it usable on the web is itself a great show of engineering ability. 
+		of going back to the tileset palette to find the one I just overwrote. I would also add a sprite analysis tool that would
+		let a game programmer to build a sprite data sheet quickly by cropping to a tile size and outlining which frames make up
+		certain animations. 
 	</p>
 	<p>
-		
+		If given much more than 8 weeks, the next big feature would be getting Gadget to run in the
+		browser. As a portfolio piece, it would be way more effective to get the audience right into gameplay rather than having to 
+		set up their environment. Also the act of making it usable on the web is itself is an interesting engineering problem. Also 
+		on the docket would be a command system that allows players to reconfigure which inputs correspond to which game actions.
 	</p>
 </body>
 </html>
